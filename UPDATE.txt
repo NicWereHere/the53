@@ -1,2 +1,2 @@
-The 53 v2.1.6.1 — File #43 — Soundtrack Update
-Added Saddle Up; retained Tunnel Vision.
+2.2.0 — Live Simulation & Settings
+Polished soundtrack controls and event-driven field animation.
