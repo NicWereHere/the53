@@ -1,6 +1,6 @@
 /* Check deployed release on launch and resume. Never clear storage. */
 (() => {
- const BUILD=154; let checking=false, last=0, navigating=false;
+ const BUILD=155; let checking=false, last=0, navigating=false;
  async function check(force=false){
   if(checking||navigating||(!force&&Date.now()-last<10000)||!navigator.onLine)return;
   checking=true;last=Date.now();

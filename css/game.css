@@ -27,3 +27,38 @@
 @media(prefers-reduced-motion:reduce){.soon-fog,.soon-lights,.soon-status i,.game-menu .coming-soon h2{animation:none!important}}
 /* v1.5.4 audio mixer */
 .mixer-head{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #e93850;padding-bottom:9px;margin-bottom:12px}.mixer-head h2{margin:0!important}.mixer-head b,.mixer-now small{color:#8de0d5;font-size:10px;letter-spacing:1.4px}.settings-dialog .mixer{gap:10px}.settings-dialog .mixer h3{color:#8de0d5;letter-spacing:1px}.mixer-panel,.mixer-player{background:linear-gradient(145deg,#292e38,#171a21);border:1px solid #414651;border-radius:8px;padding:12px}.mixer-panel hr{border:0;border-top:1px solid #414651;margin:8px 0}.mixer input[type=range]{appearance:none;-webkit-appearance:none;background:transparent;border:0;box-shadow:none}.mixer input[type=range]::-webkit-slider-runnable-track{height:6px;background:linear-gradient(90deg,#e93850,#873343);border-radius:8px}.mixer input[type=range]::-webkit-slider-thumb{appearance:none;-webkit-appearance:none;width:19px;height:19px;border-radius:4px;background:#8de0d5;border:2px solid #fff;margin-top:-6px;box-shadow:0 0 8px #8de0d555}.mixer label.mixer-switch{display:flex;align-items:center;justify-content:space-between;position:relative;min-height:32px;gap:8px}.mixer-switch input{position:absolute;right:0;opacity:0;width:44px;height:30px;margin:0;z-index:1;cursor:pointer}.mixer-switch span{flex:none;width:42px;height:23px;border-radius:15px;background:#414651;position:relative;transition:background .2s}.mixer-switch span:after{content:'';position:absolute;top:3px;left:3px;width:17px;height:17px;border-radius:50%;background:#fff;transition:transform .2s}.mixer-switch input:checked+span{background:#e93850}.mixer-switch input:checked+span:after{transform:translateX(19px)}.mixer-switch input:focus-visible+span{outline:2px solid #8de0d5}.mixer-now{display:flex;align-items:center;gap:12px}.mixer-now strong{display:block;margin-top:5px;color:white}.mixer-record{flex:none;width:54px;height:54px;border-radius:50%;background:radial-gradient(circle,#8de0d5 0 4%,#e93850 5% 27%,#121419 28% 34%,#353943 35% 37%,#121419 38% 47%,#353943 48% 50%,#121419 51% 61%,#353943 62% 64%,#121419 65%);border:1px solid #555;position:relative}.mixer-record:after{content:'';position:absolute;inset:5px;border-radius:50%;background:conic-gradient(transparent 0deg,#ffffff35 45deg,transparent 90deg,transparent 360deg)}.mixer-record.spinning{animation:record53 3s linear infinite}@keyframes record53{to{transform:rotate(360deg)}}.mixer .track-buttons{margin-top:12px;justify-content:center;gap:10px}.mixer .track-buttons button{flex:0 1 60px;background:#252932;border:1px solid #555b67;font-size:18px}.mixer .track-buttons .track-pause{flex:0 1 100px;background:#e93850;font-size:13px;border-color:#e93850}.mixer .track-options{padding:6px 0}.mixer button:focus-visible{outline:2px solid #8de0d5;outline-offset:2px}@media(prefers-reduced-motion:reduce){.mixer-record.spinning{animation:none}}
+
+/* v1.5.5: living stadium, no additional image assets. */
+.stadium-life{position:absolute;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.stadium-pan{position:absolute;inset:-3%;background:linear-gradient(90deg,#08080c 0%,#120a10 25%,transparent 57%),url('../assets/tunnel.jpg') right center/auto 100% no-repeat,#09090c;animation:stadium-pan 24s ease-in-out infinite alternate}
+.stadium-beams{position:absolute;inset:0;background:radial-gradient(ellipse at 88% 8%,#8de0d536,transparent 35%),radial-gradient(ellipse at 62% 85%,#e9385033,transparent 48%);animation:stadium-beams 8s ease-in-out infinite}
+.stadium-mist{position:absolute;inset:40% -20% -15%;background:radial-gradient(ellipse at 20% 70%,#b5cbd329,transparent 42%),radial-gradient(ellipse at 75% 50%,#a8c3c329,transparent 40%);filter:blur(22px);animation:stadium-mist 18s ease-in-out infinite alternate}
+.stadium-dust{position:absolute;inset:-20%;opacity:.28;background-image:radial-gradient(circle at 15% 25%,#fff 0 1px,transparent 2px),radial-gradient(circle at 70% 55%,#8de0d5 0 1px,transparent 2px),radial-gradient(circle at 45% 80%,#fff 0 1px,transparent 2px);background-size:173px 223px,257px 191px,311px 277px;animation:stadium-dust 38s linear infinite}
+@keyframes stadium-pan{to{transform:scale(1.035) translateX(-1%)}}
+@keyframes stadium-beams{0%,100%{opacity:.45}30%{opacity:.85}33%{opacity:.65}36%{opacity:.9}70%{opacity:.55}}
+@keyframes stadium-mist{to{transform:translate(13%,-7%);opacity:.55}}
+@keyframes stadium-dust{to{transform:translate(40px,-90px)}}
+@media(max-aspect-ratio:4/5){.stadium-pan{background-position:65% center;background-image:linear-gradient(90deg,#08080cdd,#08080c66),url('../assets/tunnel.jpg')}}
+.menu-logo{animation:logo-glimmer 8s ease-in-out infinite}
+@keyframes logo-glimmer{0%,75%,100%{filter:brightness(1)}85%{filter:brightness(1.18) drop-shadow(0 0 7px #8de0d54a)}}
+.game-choice{overflow:hidden;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.game-choice::after{content:'';position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 35%,#ffffff24 48%,transparent 60%);transform:translateX(-110%)}
+.game-choice:is(:hover,:focus-visible,:active)::after{animation:choice-sweep .75s ease-out}
+@keyframes choice-sweep{to{transform:translateX(110%)}}
+.game-choice:active{transform:translateX(4px) skewX(-25deg) scale(.97)}
+.choice-icon svg{transform-origin:center;overflow:visible}
+.game-choice[data-mode="0"]:is(:hover,:focus-visible,:active) svg{animation:ball-motion .65s ease-in-out}
+.game-choice[data-mode="1"]:is(:hover,:focus-visible,:active) svg{animation:headset-motion .7s ease-in-out}
+.game-choice[data-mode="2"]:is(:hover,:focus-visible,:active) svg{animation:trophy-motion .8s ease-in-out}
+.game-choice[data-mode="3"]:is(:hover,:focus-visible,:active) svg{animation:card-motion .65s ease-in-out}
+.game-choice[data-mode="4"]:is(:hover,:focus-visible,:active) svg text{animation:jersey-motion .8s ease-in-out}
+.game-choice[data-mode="5"]:is(:hover,:focus-visible,:active) svg{animation:gear-motion .7s ease-in-out}
+@keyframes ball-motion{50%{transform:translateX(4px) rotate(180deg)}100%{transform:rotate(360deg)}}
+@keyframes headset-motion{50%{transform:scale(1.12);filter:drop-shadow(0 0 8px #8de0d5)}}
+@keyframes trophy-motion{50%{transform:translateY(-3px);filter:brightness(1.7) drop-shadow(0 0 5px #fff)}}
+@keyframes card-motion{50%{transform:perspective(100px) rotateY(85deg)}}
+@keyframes jersey-motion{50%{fill:white;filter:drop-shadow(0 0 6px #8de0d5)}}
+@keyframes gear-motion{to{transform:rotate(360deg)}}
+.game-menu dialog[open]:not(.closing){animation:stadium-dialog-in .24s ease-out both}
+@keyframes stadium-dialog-in{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
+@media(prefers-reduced-motion:reduce){.stadium-life *,.menu-logo,.game-choice::after,.game-choice svg,.game-choice svg text,.game-menu dialog{animation:none!important;transition:none!important}}
