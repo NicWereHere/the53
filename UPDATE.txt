@@ -1,0 +1,2 @@
+The 53 v2.1.0 — Player Identity & Attributes (file 36)
+59 attributes, 38 calibrated archetype templates plus long snapper specialist, profile display, new player physical builds, snap/XP tracking and hidden trait reveal, top team selection arrows. Existing players retain OVR and appearance; missing attributes are generated when roster is equipped. Attribute spending, seasonal progression, flexible roster and depth chart roles, and full attribute-driven play resolution are not implemented. No live browser or cloud save testing performed.
