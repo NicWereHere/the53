@@ -65,6 +65,6 @@
 
 /* Responsive stadium artwork: no forced landscape crop on portrait devices. */
 .game-menu{background:#101218;}
-.stadium-pan{inset:0;background:linear-gradient(90deg,#08080c99,transparent 75%),url('../assets/tunnel-desktop.jpg') center/cover no-repeat;animation:none;}
-@media(orientation:portrait){.stadium-pan{background:linear-gradient(90deg,#08080c55,#08080c33),url('../assets/tunnel-mobile.jpg') center/100% 100% no-repeat;}}
+.stadium-pan{inset:0;background:linear-gradient(90deg,#08080c99,transparent 75%),url('../assets/tunnel-desktop.jpg?v=157') center/cover no-repeat;animation:none;}
+@media(orientation:portrait){.stadium-pan{background:linear-gradient(90deg,#08080c55,#08080c33),url('../assets/tunnel-mobile.jpg?v=157') center/cover no-repeat;}}
 .menu-logo{mix-blend-mode:normal;}
