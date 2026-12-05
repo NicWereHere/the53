@@ -1,2 +1,2 @@
-The 53 v2.1.2 — File #38 — The Passing Game
-Attribute-driven passing, coverage, pressure, sacks, target selection, receiving statistics and rushing balance adjustments.
+The 53 v2.1.3 — File #39 — Trench Warfare
+Individual blocking assignments, pass rush wins, double teams, pressure attribution, defensive tackles and trench statistics.
