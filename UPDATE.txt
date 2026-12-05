@@ -1,3 +1,2 @@
-The 53 v2.1.1 — File #37 — The Ground Game
-Attribute-driven rushing, RB rotations, rushing detail and red Back button.
-Provisional statistical resolver; full spatial physics and calibration pending.
+The 53 v2.1.2 — File #38 — The Passing Game
+Attribute-driven passing, coverage, pressure, sacks, target selection, receiving statistics and rushing balance adjustments.
