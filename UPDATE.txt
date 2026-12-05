@@ -1,2 +1,2 @@
-2.2.0 — Live Simulation & Settings
-Polished soundtrack controls and event-driven field animation.
+2.2.1 — Full Contact & Crimson Ice
+Icy menu borders, crimson hover, contact-aware field animations.
