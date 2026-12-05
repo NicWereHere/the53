@@ -1,2 +1,2 @@
-2.2.2 — Game Day Broadcast
-Permanent crimson PLAY, scoreboard, event overlays and replay controls.
+2.2.4 — Founding Eight Polish
+Uniform identities, player details, names, navigation and notification placement.
