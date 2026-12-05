@@ -1,2 +1,2 @@
-2.2.1 — Full Contact & Crimson Ice
-Icy menu borders, crimson hover, contact-aware field animations.
+2.2.2 — Game Day Broadcast
+Permanent crimson PLAY, scoreboard, event overlays and replay controls.
