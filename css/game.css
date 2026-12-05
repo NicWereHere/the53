@@ -62,3 +62,9 @@
 .game-menu dialog[open]:not(.closing){animation:stadium-dialog-in .24s ease-out both}
 @keyframes stadium-dialog-in{from{opacity:0;scale:.96}to{opacity:1;scale:1}}
 @media(prefers-reduced-motion:reduce){.stadium-life *,.menu-logo,.game-choice::after,.game-choice svg,.game-choice svg text,.game-menu dialog{animation:none!important;transition:none!important}}
+
+/* Responsive stadium artwork: no forced landscape crop on portrait devices. */
+.game-menu{background:#101218;}
+.stadium-pan{inset:0;background:linear-gradient(90deg,#08080c99,transparent 75%),url('../assets/tunnel-desktop.jpg') center/cover no-repeat;animation:none;}
+@media(orientation:portrait){.stadium-pan{background:linear-gradient(90deg,#08080c55,#08080c33),url('../assets/tunnel-mobile.jpg') center/100% 100% no-repeat;}}
+.menu-logo{mix-blend-mode:normal;}
