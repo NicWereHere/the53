@@ -1,0 +1,5 @@
+1. Run in Supabase SQL editor: ALTER TABLE public.push_subscriptions ADD COLUMN IF NOT EXISTS last_notified_build bigint;
+2. Public VAPID key is already configured in this archive.
+3. Pull main in Working Copy before importing this archive; replace the existing workflow with the included .github/workflows/push-notifications.yml. Ensure hidden folder is imported or update workflow manually.
+4. Open installed Home Screen game, sign in, Settings > Notifications > Enable. Manual GitHub workflow sends a remote test to ALL enabled subscriptions. Local preview only tests display.
+5. Automatic workflow triggers on successful main Pages deployment; major-only means x.0.0. Build marker avoids repeat sends after successful database update; retries after partial failures can duplicate. No live push test performed during packaging.

@@ -1,2 +1,2 @@
-File #57 — v2.3.5 Audio Freedom
-Background music compatibility defaults on for touch devices; stadium mixing experimental and opt-in. Transparent landscape playbook and circular Snap button.
+File #58 — v2.3.6 Stay Connected
+Push subscription settings and notification display. Requires public VAPID key configuration and delivery workflow.
