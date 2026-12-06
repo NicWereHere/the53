@@ -1,2 +1,2 @@
-v2.5.3 — Franchise Hotfix
-Menu hit testing, save-read error handling, shared release metadata, bottom-left version and duplicate navigation cleanup.
+File #67 — v2.5.4 Save Recovery
+Independent save reading, recovery export/import, preserved raw backups and cloud merge.
