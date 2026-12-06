@@ -1,1 +1,1 @@
-On-Field Physics — contact-based sacks and tackles, tighter catch/interception range, receiver coverage rings, landscape tackle animation and particles. Device testing pending. Opponent drives remain simplified.
+Offensive Playbook — expanded prototype routes, automatic handoffs, coach filter, larger field numbers, scorebug and audio mixing. Device testing pending.
