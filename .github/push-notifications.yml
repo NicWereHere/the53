@@ -1,0 +1,59 @@
+name: The 53 Push Notifications
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notifications:
+    runs-on: ubuntu-latest
+
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+      VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+
+    steps:
+      - name: Install dependencies
+        run: npm install --no-save web-push
+
+      - name: Verify notification configuration
+        run: |
+          node <<'NODE'
+          const webpush = require('web-push');
+
+          async function main() {
+            webpush.setVapidDetails(
+              'https://nicwerehere.github.io/the53/',
+              process.env.VAPID_PUBLIC_KEY,
+              process.env.VAPID_PRIVATE_KEY
+            );
+
+            const response = await fetch(
+              process.env.SUPABASE_URL +
+              '/rest/v1/push_subscriptions?select=id&limit=1',
+              {
+                headers: {
+                  apikey: process.env.SUPABASE_SECRET_KEY
+                }
+              }
+            );
+
+            if (!response.ok) {
+              throw new Error(
+                'Database connection failed: ' + response.status
+              );
+            }
+
+            console.log('VAPID configuration accepted.');
+            console.log('Supabase connection successful.');
+          }
+
+          main().catch(error => {
+            console.error(error.message);
+            process.exit(1);
+          });
+          NODE
