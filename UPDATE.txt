@@ -1,2 +1,2 @@
-2.7.0 — The Uniform Overhaul
-Eight approved branding boards in assets/branding. Primary logos extracted from boards; uniform colors and helmet details updated. Secondary/tertiary marks unchanged. Browser visual testing pending.
+2.7.2 — Update System Hotfix
+Safe main-menu updates in fullscreen, explicit blockers and manual install retry. Cache-busted scripts. Existing saves preserved.
