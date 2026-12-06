@@ -1,2 +1,2 @@
-2.7.3 — Final Whistle
-Interactive final results, accelerated clock runoff, five-minute exhibition default.
+2.7.9 — Game Day Polish
+Shared Play, Watch, Sim and Back button styling and animations.
