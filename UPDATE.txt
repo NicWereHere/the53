@@ -1,2 +1,2 @@
-File #67 — v2.5.4 Save Recovery
-Independent save reading, recovery export/import, preserved raw backups and cloud merge.
+File #70 — v2.5.7 On-Field Presentation
+Transparent play announcements and official team name colors.
