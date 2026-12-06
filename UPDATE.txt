@@ -1,2 +1,2 @@
-File #58 — v2.3.6 Stay Connected
-Push subscription settings and notification display. Requires public VAPID key configuration and delivery workflow.
+File #59 — v2.3.7 Game Day Presentation
+Responsive matchup, uniform previews, team logos, full-screen settings. Preserve existing GitHub workflows.
