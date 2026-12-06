@@ -1,1 +1,2 @@
-Game Feel — landscape-only muted forward/reverse menu video, smoother camera tracking and on-field route previews. Full gameplay overhaul remains pending. Device testing pending. Preserve existing GitHub workflows.
+v2.5.2 — Smoke and Sound
+New forward-only smoke-transition menu loop; two additional soundtrack tracks. Football Intelligence and franchise overhaul deferred.
