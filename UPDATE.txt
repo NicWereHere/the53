@@ -1,2 +1,2 @@
-v2.6.2 — Menu Polish
-Readable matchup names, prominent PLAY button, global fullscreen control, QB snap input and desktop franchise setup.
+v2.6.4 — Football Intelligence
+20% larger receiver catch radius; rating colors; player overview panels; stable desktop franchise shell.
