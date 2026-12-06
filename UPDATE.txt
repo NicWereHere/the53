@@ -1,2 +1,2 @@
-File #70 — v2.5.7 On-Field Presentation
-Transparent play announcements and official team name colors.
+v2.6.1 — Animation & Readability Hotfix
+Upright player poses, team-branded scoreboard, improved name contrast.
