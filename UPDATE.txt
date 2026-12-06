@@ -1,1 +1,1 @@
-Football Fundamentals — initial interactive rules pass. Adds broadcast HUD, play clock, timeouts, delay of game, scramble, fourth-down kick choices, forward progress and safety handling. Opponent drives remain simplified; full special teams, overtime, penalty suite and shared engine are pending. Device testing pending.
+On-Field Physics — contact-based sacks and tackles, tighter catch/interception range, receiver coverage rings, landscape tackle animation and particles. Device testing pending. Opponent drives remain simplified.
