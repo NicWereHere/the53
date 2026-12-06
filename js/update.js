@@ -1,5 +1,5 @@
 (()=>{
- const BUILD=236; let checking=false,pending=null,installing=false,seen=0;
+ const BUILD=237; let checking=false,pending=null,installing=false,seen=0;
  const active=()=>!!document.querySelector('#ix-field,#live-field');
  const safe=()=>document.body.classList.contains('main-menu')&&!active()&&!location.hash&&!document.querySelector('dialog[open]')&&!(typeof busy!=='undefined'&&busy)&&!(typeof dirty!=='undefined'&&dirty)&&!(typeof account!=='undefined'&&account&&!ready)&&!document.querySelector('input:focus,textarea:focus,select:focus');
  function install(){if(!pending||installing||!safe())return;const u=new URL(location.href);if(u.searchParams.get('build')===String(pending.build))return;installing=true;const overlay=document.createElement('div');overlay.className='auto-update-screen';overlay.innerHTML='<strong>INSTALLING UPDATE</strong><span></span><i></i>';overlay.querySelector('span').textContent='Version '+pending.version;document.body.append(overlay);u.searchParams.set('build',pending.build);u.searchParams.set('_refresh',Date.now());u.searchParams.set('skipIntro','1');setTimeout(()=>{if(safe())location.replace(u.href);else{overlay.remove();installing=false}},350)}

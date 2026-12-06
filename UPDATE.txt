@@ -1,2 +1,2 @@
-File #56 — v2.3.4 Stay Connected
-Portrait camera, zoom preferences, Home logo. Push receiver foundation only; backend subscription and delivery not configured.
+File #57 — v2.3.5 Audio Freedom
+Background music compatibility defaults on for touch devices; stadium mixing experimental and opt-in. Transparent landscape playbook and circular Snap button.
