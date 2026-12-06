@@ -1,2 +1,2 @@
-v2.6.5 — Soundtrack Expansion
-Four new tracks: Shadow Court, Skip the Bell, Team, Earn Your Stripes.
+v2.6.6 — Game Day Polish
+Football kickoff button, expanded on-field playbook, symmetrical scoreboard.
