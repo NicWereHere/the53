@@ -1,2 +1,1 @@
-File #59 — v2.3.7 Game Day Presentation
-Responsive matchup, uniform previews, team logos, full-screen settings. Preserve existing GitHub workflows.
+Football Fundamentals — initial interactive rules pass. Adds broadcast HUD, play clock, timeouts, delay of game, scramble, fourth-down kick choices, forward progress and safety handling. Opponent drives remain simplified; full special teams, overtime, penalty suite and shared engine are pending. Device testing pending.
