@@ -1,2 +1,2 @@
-v2.6.10 — Camera & Cloud Save Safety
-Fixed-scale horizontal camera; non-destructive cloud conflict review.
+2.7.0 — The Uniform Overhaul
+Eight approved branding boards in assets/branding. Primary logos extracted from boards; uniform colors and helmet details updated. Secondary/tertiary marks unchanged. Browser visual testing pending.
