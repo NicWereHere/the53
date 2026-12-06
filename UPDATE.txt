@@ -1,2 +1,2 @@
-v2.5.2 — Smoke and Sound
-New forward-only smoke-transition menu loop; two additional soundtrack tracks. Football Intelligence and franchise overhaul deferred.
+v2.5.3 — Franchise Hotfix
+Menu hit testing, save-read error handling, shared release metadata, bottom-left version and duplicate navigation cleanup.

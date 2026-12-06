@@ -173,3 +173,10 @@ body button.universal-back,body:not(.main-menu) #app button.universal-back,body 
 .ix-broadcast b{display:flex;align-items:center;justify-content:center;gap:5px;padding:4px 8px;font-size:clamp(13px,2.6vw,24px);border-radius:3px}.ix-broadcast img{width:26px;height:26px;object-fit:contain}.ix-top #ix-timeout{font-size:11px;padding:6px;white-space:nowrap;border:1px solid #8de0d5}.gd-config>.gd-options:nth-of-type(1) button:nth-child(1){border-color:#e93850}.gd-config>.gd-options:nth-of-type(1) button:nth-child(2){border-color:#8de0d5}.gd-config>.gd-options:nth-of-type(1) button:nth-child(3){border-color:#e9bd65}.gd-config h3{margin:5px 0;font-size:12px}.gd-config .gd-options button{min-height:30px;padding:5px}.gd-config .gd-injuries .gd-options button{border-radius:20px}.gd-config .gd-kick{margin-top:5px}
 
 .menu-video{display:none;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1;pointer-events:none;filter:brightness(.72)}@media(orientation:landscape){body:not(.no-menu-motion) .menu-video.is-playing{display:block}.game-menu:has(.menu-video.is-playing) .stadium-life{display:none}}@media(prefers-reduced-motion:reduce){.menu-video{display:none!important}}
+
+/* 2.5.3: keep decorative layers out of the pointer hit-test stack. */
+.game-menu .stadium-life,.game-menu .stadium-life *, .game-menu .menu-video,.game-menu .menu-tackle{pointer-events:none!important}
+.game-menu .menu-list{position:relative;z-index:5;pointer-events:auto}
+.game-menu .menu-tools{z-index:6}
+.game-menu .menu-version{position:absolute;left:max(16px,env(safe-area-inset-left));bottom:max(12px,env(safe-area-inset-bottom));top:auto;right:auto;z-index:4;pointer-events:none;text-shadow:0 1px 4px #000;background:#101217aa;padding:4px 7px;border-radius:3px}
+body.explicit-main-menu #home-button{display:none!important}
