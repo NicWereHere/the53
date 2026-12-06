@@ -1,1 +1,1 @@
-Offensive Playbook — expanded prototype routes, automatic handoffs, coach filter, larger field numbers, scorebug and audio mixing. Device testing pending.
+Game Feel — landscape-only muted forward/reverse menu video, smoother camera tracking and on-field route previews. Full gameplay overhaul remains pending. Device testing pending. Preserve existing GitHub workflows.
