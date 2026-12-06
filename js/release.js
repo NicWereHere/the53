@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "2.7.0", "build": 273, "name": "The Uniform Overhaul"});
+const RELEASE = Object.freeze({"version": "2.7.1", "build": 274, "name": "Ground Game Overhaul"});
