@@ -234,3 +234,5 @@ body.desktop-layout:not(.main-menu)>main{max-width:min(1600px,98vw);padding:10px
 .gd-team>.gd-team-identity{display:flex;flex-direction:column;justify-content:center;gap:2px;min-height:0;line-height:1.05;font-size:clamp(11px,1.2vw,18px)}
 .gd-team-identity>b{font-size:clamp(15px,2.15vw,32px);letter-spacing:-.025em;max-width:100%;overflow-wrap:anywhere}
 .matchup-identity h2,.matchup-identity small:first-child{color:var(--identity)!important;text-shadow:none!important;-webkit-text-stroke:0!important;font-family:Impact,'Arial Black',system-ui,sans-serif;font-weight:900}
+
+.ix-final{text-align:center;width:100%;max-width:1000px;margin:auto;padding:12px;box-sizing:border-box}.ix-final>h1{font-size:clamp(32px,7vw,76px);font-style:italic;margin:8px 0}.ix-final>h1.won{color:#8de0d5}.ix-final>h1.lost{color:#e93850}.ix-final .ex-team img{max-height:clamp(50px,19vh,150px);object-fit:contain}.ix-final .ex-team h1{font-size:clamp(28px,6vw,60px);margin:4px}.ix-final-actions{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}.ix-final .ex-match{align-items:center}.ix-final .ex-team h2{font-size:clamp(12px,2vw,24px)}

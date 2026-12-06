@@ -1,2 +1,2 @@
-2.7.2 — Update System Hotfix
-Safe main-menu updates in fullscreen, explicit blockers and manual install retry. Cache-busted scripts. Existing saves preserved.
+2.7.3 — Final Whistle
+Interactive final results, accelerated clock runoff, five-minute exhibition default.

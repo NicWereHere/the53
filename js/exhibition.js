@@ -1,4 +1,4 @@
-let exhibition={away:0,home:5,minutes:15,injuries:true,awayUniform:"away",homeUniform:"home"};
+let exhibition={away:0,home:5,minutes:5,injuries:true,awayUniform:"away",homeUniform:"home"};
 let exhibitionLeague=null;
 function exhibitionTeams(){return (exhibitionLeague||(exhibitionLeague=createLeague('ufl',0,false,exhibition.injuries))).teams}
 function featuredPlayers(t){const rank={Generational:4,Superstar:3,Star:2,Hidden:0,Normal:1};return t.roster.filter(p=>!['K','P','LS'].includes(p.pos)).sort((a,b)=>rank[trait(b)]-rank[trait(a)]||b.ovr-a.ovr).slice(0,3)}
