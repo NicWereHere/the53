@@ -1,0 +1,163 @@
+name: The 53 Automatic Update Notifications
+
+on:
+  deployment_status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: the53-update-notifications
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    if: >
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'workflow_dispatch' ||
+      (github.event.deployment_status.state == 'success' &&
+      github.event.deployment.environment == 'github-pages'))
+
+    runs-on: ubuntu-latest
+
+    env:
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+      VAPID_PUBLIC_KEY: ${{ secrets.VAPID_PUBLIC_KEY }}
+      VAPID_PRIVATE_KEY: ${{ secrets.VAPID_PRIVATE_KEY }}
+
+    steps:
+      - name: Install dependencies
+        run: npm install --no-save web-push
+
+      - name: Notify players
+        run: |
+          node <<'NODE'
+          const webpush = require('web-push');
+
+          const site = 'https://nicwerehere.github.io/the53/';
+          const api = process.env.SUPABASE_URL.replace(/\/$/, '') + '/rest/v1/';
+
+          async function db(path, options = {}) {
+            const response = await fetch(api + path, {
+              ...options,
+              headers: {
+                apikey: process.env.SUPABASE_SECRET_KEY,
+                'Content-Type': 'application/json',
+                ...options.headers
+              }
+            });
+
+            if (!response.ok) {
+              throw new Error('Database error: ' + response.status);
+            }
+
+            return response;
+          }
+
+          async function main() {
+            const response = await fetch(
+              site + 'version.json?t=' + Date.now()
+            );
+
+            if (!response.ok) {
+              throw new Error('Published version unavailable');
+            }
+
+            const release = await response.json();
+            const build = Number(release.build);
+            const version = String(release.version);
+
+            if (!Number.isSafeInteger(build) || build < 1) {
+              throw new Error('Invalid build number');
+            }
+
+            const history = await (
+              await db('push_update_history?select=build&order=build.desc&limit=1')
+            ).json();
+
+            if (history.length && history[0].build >= build) {
+              console.log('Update already announced.');
+              return;
+            }
+
+            webpush.setVapidDetails(
+              site,
+              process.env.VAPID_PUBLIC_KEY,
+              process.env.VAPID_PRIVATE_KEY
+            );
+
+            const devices = [];
+
+            for (let offset = 0; ; offset += 500) {
+              const batch = await (
+                await db(
+                  'push_subscriptions?select=id,endpoint,p256dh,auth&enabled=eq.true&order=id&limit=500&offset=' + offset
+                )
+              ).json();
+
+              devices.push(...batch);
+              if (batch.length < 500) break;
+            }
+
+            const claim = await db(
+              'push_update_history?on_conflict=build',
+              {
+                method: 'POST',
+                headers: {
+                  Prefer: 'resolution=ignore-duplicates,return=representation'
+                },
+                body: JSON.stringify({ build, version })
+              }
+            );
+
+            if (!(await claim.json()).length) {
+              console.log('Update already claimed.');
+              return;
+            }
+
+            let sent = 0;
+            let failed = 0;
+
+            for (const device of devices) {
+              try {
+                await webpush.sendNotification(
+                  {
+                    endpoint: device.endpoint,
+                    keys: {
+                      p256dh: device.p256dh,
+                      auth: device.auth
+                    }
+                  },
+                  JSON.stringify({
+                    title: 'The 53 - New Update!',
+                    body: 'Version ' + version +
+                      ' is available. Open the game to see what is new!',
+                    url: '/the53/'
+                  }),
+                  { TTL: 86400 }
+                );
+
+                sent++;
+              } catch (error) {
+                failed++;
+                console.log(
+                  'Delivery failed: ' +
+                  (error.statusCode || 'unknown')
+                );
+              }
+            }
+
+            console.log('Version: ' + version);
+            console.log('Sent: ' + sent);
+            console.log('Failed: ' + failed);
+
+            if (failed) process.exitCode = 1;
+          }
+
+          main().catch(error => {
+            console.error(error.message);
+            process.exit(1);
+          });
+          NODE
