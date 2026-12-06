@@ -1,2 +1,2 @@
-2.2.4 — Founding Eight Polish
-Uniform identities, player details, names, navigation and notification placement.
+2.2.5 — Uniform Identity
+Random team selection, home and away uniform options, vector jersey digits and cartoon helmets.
