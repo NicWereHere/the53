@@ -1,2 +1,2 @@
-2.2.5 — Uniform Identity
-Random team selection, home and away uniform options, vector jersey digits and cartoon helmets.
+File #53 / v2.3.1 — Automatic Updates
+Automatic launch and main-menu updates; active games and other screens protected.
