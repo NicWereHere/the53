@@ -1,2 +1,2 @@
-v2.6.6 — Game Day Polish
-Football kickoff button, expanded on-field playbook, symmetrical scoreboard.
+v2.6.10 — Camera & Cloud Save Safety
+Fixed-scale horizontal camera; non-destructive cloud conflict review.
