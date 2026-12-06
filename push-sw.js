@@ -1,0 +1,2 @@
+self.addEventListener('push',event=>{let data={};try{data=event.data.json()}catch{}event.waitUntil(self.registration.showNotification('The 53 — New update',{body:data.version?'Version '+String(data.version)+' is available.':'A new update is available.',icon:'icon-192.png',tag:'the53-update'}))});
+self.addEventListener('notificationclick',event=>{event.notification.close();event.waitUntil(clients.openWindow(new URL('./',self.registration.scope).href))});
