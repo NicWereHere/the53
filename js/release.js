@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.2.5", "build": 327, "name": "Weekly Hub Carousel", "description": "Full-height sliding weekly activity cards with custom vector graphics.", "file": 128});
+const RELEASE = Object.freeze({"version": "3.2.6", "build": 328, "name": "Coaching Attributes", "description": "Individual coaching ratings, role-weighted overall and career progression.", "file": 129});
