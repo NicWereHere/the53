@@ -8,7 +8,7 @@ function benchmark(count,engine,progress=()=>{},seed=53){
  }finally{Math.random=old;}}
 if(typeof module!=='undefined'){module.exports=benchmark;if(require.main===module)console.log(JSON.stringify(benchmark(Number(process.argv[2]||10000),require('./engine')),null,2));}
 else if(typeof importScripts==='function'){
- const build=296,version='2.8.13',expected='bfff61c94fe7362925187c8a6019e9a2fa47d0677c34d745df30edb742abee88';
+ const build=297,version='2.8.14',expected='bfff61c94fe7362925187c8a6019e9a2fa47d0677c34d745df30edb742abee88';
  onmessage=async e=>{try{
  const startedAt=new Date().toISOString(),benchmarkId=e.data.id;
  const urls=['names.js','attributes.js','engine.js'].map(n=>new URL(n+'?v='+build+'&run='+encodeURIComponent(benchmarkId),self.location.href));

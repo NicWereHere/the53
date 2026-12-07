@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "2.8.13", "build": 296, "name": "Simulation Lab Hotfix", "description": "Verified fresh benchmark engine loading and report provenance.", "file": 108});
+const RELEASE = Object.freeze({"version": "2.8.14", "build": 297, "name": "Season Simulation", "description": "Multi-week franchise simulation with weekly autosaves and UFL broadcast progress.", "file": 109});
