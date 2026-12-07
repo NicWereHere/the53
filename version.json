@@ -1,7 +1,7 @@
 {
-  "version": "3.3.8",
-  "build": 337,
-  "name": "Franchise & Gameplay UI Overhaul",
-  "description": "Color-coded gameplay and franchise controls, broadcast styling, and swipe-to-hide mobile navigation.",
-  "file": 138
+  "version": "3.3.9",
+  "build": 338,
+  "name": "Automatic Update Hotfix",
+  "description": "Automatic update hotfix, smoother mobile navigation and shared searchable player selectors with headshots, development traits and combined filters.",
+  "file": 139
 }

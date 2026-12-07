@@ -14,7 +14,8 @@
  function nav(){return root.querySelector('.central-nav322')}
  function hide(on){let n=nav();if(!n)return;n.classList.toggle('nav-hidden338',on);if(on)n.setAttribute('inert','');else n.removeAttribute('inert')}
  root.addEventListener('touchstart',e=>{if(!portrait.matches||!e.target.closest('#content')||e.target.closest('.hub-rail327, input, select, textarea')){start=null;return}start={x:e.touches[0].clientX,y:e.touches[0].clientY};},{passive:true});
- root.addEventListener('touchend',e=>{if(!start)return;let p=e.changedTouches[0],dy=p.clientY-start.y,dx=p.clientX-start.x;start=null;if(Math.abs(dy)>35&&Math.abs(dy)>Math.abs(dx)*1.4)hide(dy<0);},{passive:true});
- root.addEventListener('scroll',e=>{if(!portrait.matches||e.target.id!=='content')return;let y=e.target.scrollTop;if(y<=0)hide(false);else if(Math.abs(y-last)>12){hide(y>last);last=y;}},{capture:true,passive:true});
+ root.addEventListener('touchcancel',()=>{start=null;},{passive:true});
+ root.addEventListener('touchend',e=>{if(!start)return;let p=e.changedTouches[0],dy=p.clientY-start.y,dx=p.clientX-start.x;start=null;if(Math.abs(dy)>48&&Math.abs(dy)>Math.abs(dx)*1.4)hide(dy<0);},{passive:true});
+ root.addEventListener('scroll',e=>{if(!portrait.matches||e.target.id!=='content')return;let y=e.target.scrollTop;if(y<=0){hide(false);last=0;}else if(Math.abs(y-last)>24){hide(y>last);last=y;}},{capture:true,passive:true});
  root.addEventListener('click',e=>{if(e.target.closest('.central-nav322 button')){hide(false);last=0;}});portrait.addEventListener('change',()=>{hide(false);last=0;});
 })();

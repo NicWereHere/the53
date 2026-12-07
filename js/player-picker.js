@@ -1,0 +1,28 @@
+// Shared player selector; native select remains the authoritative value and event source.
+(()=>{
+const rank={Hidden:0,Normal:1,Star:2,Superstar:3,Generational:4};
+function enhance(sel){
+ if(sel.dataset.playerPicker||typeof s==='undefined'||!s?.teams?.[s.user])return;
+ const t=s.teams[s.user], roster=t.roster, fa=sel.matches('.fa317 select'), finder=sel.id==='finder-asset100', compare=sel.getAttribute('aria-label')==='Compare player', specialist=(sel.getAttribute('onchange')||'').startsWith('specialistSet325(');
+ if(!fa&&!finder&&!compare&&!specialist)return;
+ const pool=fa?s.freeAgents303||[]:roster, brand=brands.find(b=>b[0]===t.name)||brands[0];
+ const entries=Array.from(sel.options,o=>({o,p:compare?roster[Number(o.value)]:pool.find(p=>String(p.id)===(finder?o.value.startsWith('p:')?o.value.slice(2):null:o.value))}));
+ const details=document.createElement('details');details.className='fa-picker339 player-picker339';
+ const summary=document.createElement('summary'), controls=document.createElement('div'), list=document.createElement('div');controls.className='player-filters339';list.className='fa-options339';
+ const row=e=>{const p=e?.p;return !p?esc(e?.o.textContent||'Choose player'):`<span class="fa-face339">${playerArt(p,brand).replace('viewBox="0 0 120 160"','viewBox="28 0 64 64"')}</span><span class="fa-info339"><strong>${esc(p.name)}</strong><small>${esc(p.pos)} · Age ${p.age}</small><span class="fa-trait339" style="color:${devInfo[trait(p)][1]}">${devIcon(p)} ${esc(trait(p))}</span></span><b class="fa-ovr339">${p.ovr}<small>OVR</small></b>`};
+ const fields={ovr:'Overall',name:'Name',age:'Age',dev:'Development',pos:'Position',salary:'Salary',experience:'Experience',injury:'Injury status',archetype:'Archetype',height:'Height',weight:'Weight'};
+ for(const k of new Set(entries.flatMap(e=>Object.keys(e.p?.ratings||{}))))fields['rating:'+k]=k;
+ const value=(p,k)=>k==='dev'?rank[trait(p)]:k==='injury'?(p.injury?1:0):k.startsWith('rating:')?p.ratings?.[k.slice(7)]:p[k];
+ const keys=Object.keys(fields).filter(k=>entries.some(e=>e.p&&value(e.p,k)!=null));
+ function select(label,opts){const x=document.createElement('select');x.setAttribute('aria-label',label);for(const [v,n] of opts)x.add(new Option(n,v));return x}
+ const search=document.createElement('input');search.type='search';search.placeholder='Search players…';search.setAttribute('aria-label','Search players');
+ const sort=select('Sort by',keys.map(k=>[k,fields[k]])), direction=select('Sort direction',[['desc','High to low / Z–A'],['asc','Low to high / A–Z']]);
+ const filter=select('Filter attribute',[['','Add filter'],...keys.map(k=>[k,fields[k]])]), filterList=document.createElement('div');filterList.className='player-filter-list339';const rules=[];
+ function draw(){list.replaceChildren();const q=search.value.trim().toLowerCase();const visible=entries.filter(e=>!e.o.disabled&&(!q||e.o.textContent.toLowerCase().includes(q))&&(!e.p?!rules.length:rules.every(r=>{const v=value(e.p,r.k);return v!=null&&(r.numeric?(r.min.value===''||Number(v)>=Number(r.min.value))&&(r.max.value===''||Number(v)<=Number(r.max.value)):!r.choice.value||String(v)===r.choice.value)})));
+ visible.sort((a,b)=>{if(!a.p||!b.p)return a.p?-1:b.p?1:0;const x=value(a.p,sort.value),y=value(b.p,sort.value);if(x==null||y==null)return x==null?(y==null?0:1):-1;return (typeof x==='number'&&typeof y==='number'?x-y:String(x).localeCompare(String(y)))*(direction.value==='asc'?1:-1)});
+ for(const e of visible){const b=document.createElement('button');b.type='button';b.className='fa-option339';b.innerHTML=row(e);b.setAttribute('aria-pressed',String(e.o.selected));b.onclick=()=>{sel.value=e.o.value;summary.innerHTML=row(e);details.open=false;sel.dispatchEvent(new Event('change',{bubbles:true}));};list.append(b)}if(!visible.length)list.textContent='No matching players';}
+ filter.onchange=()=>{const k=filter.value;filter.value='';if(!k||rules.some(r=>r.k===k))return;const r={k}, line=document.createElement('div');line.className='player-filter-row339';const label=document.createElement('span');label.textContent=fields[k];line.append(label);const vals=entries.filter(e=>e.p).map(e=>value(e.p,k)).filter(v=>v!=null);r.numeric=!['dev','injury','pos','name','archetype'].includes(k)&&vals.every(v=>typeof v==='number');if(r.numeric){for(const n of ['min','max']){const input=document.createElement('input');input.type='number';input.placeholder=n;input.setAttribute('aria-label',fields[k]+' '+n);input.oninput=draw;r[n]=input;line.append(input)}}else{r.choice=select(fields[k],[['','Any'],...Array.from(new Set(vals)).map(v=>[String(v),k==='dev'?Object.keys(rank).find(x=>rank[x]===v):k==='injury'?v?'Injured':'Healthy':String(v)])]);r.choice.onchange=draw;line.append(r.choice)}const remove=document.createElement('button');remove.type='button';remove.textContent='×';remove.setAttribute('aria-label','Remove '+fields[k]+' filter');remove.onclick=()=>{rules.splice(rules.indexOf(r),1);line.remove();draw()};line.append(remove);rules.push(r);filterList.append(line);draw()};
+ search.oninput=draw;sort.onchange=direction.onchange=draw;controls.append(search,sort,direction,filter,filterList);summary.innerHTML=row(entries.find(e=>e.o.selected));details.append(summary,controls,list);sel.dataset.playerPicker='1';sel.hidden=true;sel.style.display='none';sel.before(details);details.addEventListener('toggle',()=>{if(details.open)draw()});sel.addEventListener('change',()=>{summary.innerHTML=row(entries.find(e=>e.o.selected))});
+}
+const scan=()=>document.querySelectorAll('#app select:not([data-player-picker])').forEach(enhance);new MutationObserver(scan).observe(document.querySelector('#app'),{childList:true,subtree:true});scan();
+})();
