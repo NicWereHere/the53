@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.1.1", "build": 321, "name": "Camera and Offseason Polish", "description": "Gameplay camera modes, trade restrictions, offseason styling and synchronized update metadata.", "file": 122});
+const RELEASE = Object.freeze({"version": "3.2.0", "build": 322, "name": "Franchise Central", "description": "Six-tab franchise navigation and management hubs.", "file": 123});
