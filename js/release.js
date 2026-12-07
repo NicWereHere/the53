@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "2.9.0", "build": 298, "name": "Road to the Gridiron Bowl", "description": "Conference playoffs, season finale and championship recap.", "file": 110});
+const RELEASE = Object.freeze({"version": "2.9.2", "build": 300, "name": "Overtime Overhaul", "description": "Overtime possession rules and postseason continuation.", "file": 112});
