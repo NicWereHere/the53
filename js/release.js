@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.0.5", "build": 319, "name": "Trade Finder Recovery", "description": "Season-aware trade picks and contract validation; visible search errors.", "file": 120});
+const RELEASE = Object.freeze({"version": "3.1.0", "build": 320, "name": "Gameplay Overhaul Preview", "description": "Ball carrier speed, blocking, receiver tracking and shared route paths.", "file": 121});
