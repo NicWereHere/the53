@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.1", "build": 330, "name": "On-Field Realism", "description": "Manual kickoff and camera corrections, personnel rotations, blocking, movement and tackle animations.", "file": 131});
+const RELEASE = Object.freeze({"version": "3.3.2", "build": 331, "name": "Controller Support", "description": "Controller input, receiver button indicators, kicking controls and camera revisions.", "file": 132});
