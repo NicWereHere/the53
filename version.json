@@ -1,7 +1,7 @@
 {
-  "version": "3.3.9",
-  "build": 338,
-  "name": "Automatic Update Hotfix",
-  "description": "Automatic update hotfix, smoother mobile navigation and shared searchable player selectors with headshots, development traits and combined filters.",
-  "file": 139
+  "version": "3.3.10",
+  "build": 339,
+  "name": "Game Day Hotfix",
+  "description": "Reduced Game Day initialization overhead, scoped UI observers, lazy player headshots and matchup validation.",
+  "file": 140
 }

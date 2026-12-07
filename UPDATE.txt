@@ -1,3 +1,2 @@
-File #139 — v3.3.9 Build 338
-Automatic updates no longer wait indefinitely for cloud sync; local storage safety and gameplay protection remain enforced.
-Existing stuck clients may require one manual refresh. Live browser testing pending.
+File #140 — v3.3.10 Build 339
+Game Day initialization and mobile UI performance hotfix. Player picker renders 24 entries at a time. Matchup validation added. Live iPhone crash reproduction and verification pending.
