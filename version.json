@@ -1,7 +1,7 @@
 {
-  "version": "2.9.3",
-  "build": 301,
-  "name": "League Foundation",
-  "description": "Configurable league generation and postseason advance controls; offseason management pending.",
-  "file": 113
+  "version": "3.0",
+  "build": 314,
+  "name": "The Offseason",
+  "description": "Six-stage offseason testing release with contracts, free agency, draft, roster management and season rollover.",
+  "file": 115
 }
