@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "2.8.3", "build": 286, "name": "GM Intelligence"});
+const RELEASE = Object.freeze({"version": "2.8.4", "build": 287, "name": "Update Notification Fix", "description": "Fixed outdated update messages. GM personalities, improved trade search and roster filters are included from GM Intelligence."});
