@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.0", "build": 329, "name": "Special Teams", "description": "Interactive kicking, kickoffs, returns and special teams controls.", "file": 130});
+const RELEASE = Object.freeze({"version": "3.3.1", "build": 330, "name": "On-Field Realism", "description": "Manual kickoff and camera corrections, personnel rotations, blocking, movement and tackle animations.", "file": 131});
