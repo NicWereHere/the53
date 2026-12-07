@@ -1,2 +1,2 @@
-2.8.4 — Update Notification Fix (Build 287)
-Fixed outdated update messages. GM personalities, improved trade search and roster filters are included from GM Intelligence.
+2.8.6 — Update & Trade Finder Hotfix (Build 289)
+Synchronized version labels, safer update retries and a prominent mobile Trade Finder button.
