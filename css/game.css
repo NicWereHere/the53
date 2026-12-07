@@ -269,3 +269,9 @@ body button.universal-back{display:inline-flex;align-items:center;justify-conten
 .team-home100,.roster-arrow100{background:transparent!important;border:0!important;box-shadow:none!important;color:inherit;font:inherit;padding:0;cursor:pointer}.team-home100:hover{filter:brightness(1.3)}.roster-arrow100{color:#8de0d5;font-size:30px;min-width:48px;min-height:44px}.roster-arrow100:disabled{opacity:.25;cursor:default}.roster-arrow100:not(:disabled):hover{transform:scale(1.15)}#finder-results100{max-height:55vh;overflow:auto;display:grid;gap:8px}
 
 .tc97-top{flex-wrap:wrap}.tc97-top .tc-finder101{background:linear-gradient(135deg,#24494b,#17292d);color:#8de0d5;border:2px solid #8de0d5;font-weight:900;font-style:italic;padding:12px 18px;transition:transform .18s,box-shadow .18s}.tc-finder101:hover{transform:translateY(-2px);box-shadow:0 0 16px #8de0d566}.tc-finder101:active{transform:scale(.97)}.tc97-assets{height:auto;min-height:28px;max-height:100px}@media(max-width:700px){.tc97-top h2{flex:1 0 100%;margin:0}.tc97-top .tc-finder101{flex:1 0 100%}.tc97-top select{flex:1;min-width:0;max-width:100%}}
+
+/* Cloud conflict dialog: keep every action reachable on short screens. */
+#menu-dialog.cloud-conflict-dialog{box-sizing:border-box;max-height:calc(100dvh - 48px);max-width:calc(100vw - 24px);overflow-y:auto;overscroll-behavior:contain;padding:16px;align-content:start;}
+#menu-dialog.cloud-conflict-dialog .panel{min-height:0;margin:8px 0;padding:12px;}
+#menu-dialog.cloud-conflict-dialog h3{margin:16px 0 6px;}
+#menu-dialog.cloud-conflict-dialog button{flex-shrink:0;min-height:44px;margin:6px 0;}
