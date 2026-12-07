@@ -1,2 +1,2 @@
-const RELEASE = Object.freeze({"version": "2.8.9", "build": 292, "name": "Simulation Lab Expansion", "description": "Isolated seeded benchmarks, statistical distributions, opponent correlations and exportable reports.", "file": 104});
+const RELEASE = Object.freeze({"version": "2.8.10", "build": 293, "name": "Simulation Calibration", "description": "Balanced rushing and passing, corrected touchdown first downs, quick-simulation overtime and conversion diagnostics.", "file": 105});
 document.querySelector("#release-version").textContent = "v"+RELEASE.version;
