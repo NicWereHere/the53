@@ -1,2 +1,2 @@
-File #140 — v3.3.10 Build 339
-Game Day initialization and mobile UI performance hotfix. Player picker renders 24 entries at a time. Matchup validation added. Live iPhone crash reproduction and verification pending.
+File #141 — v3.3.11 Build 340
+Crimson Ice navigation, standardized advance and back buttons, and Free Agency navigation fixes. Live visual testing pending.

@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.10", "build": 339, "name": "Game Day Hotfix", "description": "Reduced Game Day initialization overhead, scoped UI observers, lazy player headshots and matchup validation.", "file": 140});
+const RELEASE = Object.freeze({"version": "3.3.11", "build": 340, "name": "Crimson Ice Navigation", "description": "Unified franchise navigation, advance and back controls; Free Agency navigation fixes.", "file": 141});
