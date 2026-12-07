@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.2", "build": 331, "name": "Controller Support", "description": "Controller input, receiver button indicators, kicking controls and camera revisions.", "file": 132});
+const RELEASE = Object.freeze({"version": "3.3.3", "build": 332, "name": "Controller Refinements", "description": "Default Play Now controller focus, Circle gameplay protection, and horizontal Dynamic camera tracking with full field width.", "file": 133});
