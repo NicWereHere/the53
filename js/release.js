@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.3", "build": 332, "name": "Controller Refinements", "description": "Default Play Now controller focus, Circle gameplay protection, and horizontal Dynamic camera tracking with full field width.", "file": 133});
+const RELEASE = Object.freeze({"version": "3.3.4", "build": 333, "name": "Gameplay Presentation & Scramble Drill", "description": "Successful kick celebration, camera shortcut indicators, and receiver scramble drill AI.", "file": 134});
