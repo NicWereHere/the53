@@ -26,7 +26,7 @@ function createLeague(type,user,cap,injuries,config={}){let definitions=config.t
 function teamOverall(t){const counts={QB:1,RB:1,FB:1,WR:3,TE:1,LT:1,LG:1,C:1,RG:1,RT:1,DE:2,DT:2,LB:3,CB:3,FS:1,SS:1};let sum=0,w=0;for(const [pos,n] of Object.entries(counts)){let r=t.roster.filter(p=>p.pos===pos).sort((a,b)=>b.ovr-a.ovr).slice(0,n);for(const p of r){let weight=pos==='QB'?2:pos==='FB'?.35:1;sum+=p.ovr*weight;w+=weight}}let depth=t.roster.filter(p=>!['K','P','LS'].includes(p.pos));let avg=depth.reduce((a,p)=>a+p.ovr,0)/Math.max(1,depth.length);return clamp(Math.round(.85*sum/Math.max(1,w)+.15*avg+3),50,99)}
 function strength(t,ps){let r=t.roster.filter(p=>ps.includes(p.pos)&&!p.injury).sort((a,b)=>b.ovr-a.ovr);return r.length?r.slice(0,Math.min(5,r.length)).reduce((a,p)=>a+p.ovr,0)/Math.min(5,r.length):45}
 // Ground-game resolver: matchup-adjusted outcome distribution, not a spatial physics engine.
-function rushDepth(t,pos,n=1){return t.roster.filter(p=>p.pos===pos&&!p.injury).sort((a,b)=>b.ovr-a.ovr).slice(0,n)}
+function rushDepth(t,pos,n=1){return t.roster.filter(p=>p.pos===pos&&!p.injury).sort((a,b)=>typeof depthCompare325==='function'?depthCompare325(t,a,b):b.ovr-a.ovr).slice(0,n)}
 function rushRating(p,k,f=75){return p?.ratings?.[k]??f}
 function rushMean(ps,keys){return ps.length?ps.reduce((s,p)=>s+keys.reduce((v,k)=>v+rushRating(p,k),0)/keys.length,0)/ps.length:60}
 // Assignment-level statistical trench resolver. Each defender gets one primary matchup.
