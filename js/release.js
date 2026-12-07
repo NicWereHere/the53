@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.14", "build": 343, "name": "Franchise Preview Update", "description": "Franchise preview, free agent selection, scheme icons and animated weekly activities.", "file": 144});
+const RELEASE = Object.freeze({"version": "3.3.15", "build": 344, "name": "Draft Experience Update", "description": "Draft staging, recap, prospect ranges, scheme selection and free agency picker fix.", "file": 145});
