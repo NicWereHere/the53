@@ -358,3 +358,39 @@ body button.universal-back{display:inline-flex;align-items:center;justify-conten
  #app .weekly-head323 button:disabled{color:#d2d7df!important;background:#343c48!important;opacity:.8}
  #app .hub327 .hub-rail327{padding-inline:0}
 }
+/* 338 unified sports interface */
+[data-ui-tone]{--ui-base:#234e85;--ui-edge:#94c8ff}
+[data-ui-tone=green]{--ui-base:#17613e;--ui-edge:#80efa8}
+[data-ui-tone=purple]{--ui-base:#54377d;--ui-edge:#c9a9ff}
+[data-ui-tone=gold]{--ui-base:#805918;--ui-edge:#ffda81}
+[data-ui-tone=red]{--ui-base:#85323b;--ui-edge:#ff9ba5}
+[data-ui-tone=teal]{--ui-base:#285b68;--ui-edge:#8ae1ec}
+[data-ui-tone=orange]{--ui-base:#914619;--ui-edge:#ffbd76}
+#app button[data-ui-tone],#app select[data-ui-tone],.ix-kick-meter330 button[data-ui-tone]{background:linear-gradient(155deg,#ffffff24,transparent 45%,#0005),var(--ui-base)!important;border:1px solid var(--ui-edge)!important;color:#fff!important;box-shadow:inset 0 1px 0 #ffffff50,0 3px 8px #0005;border-radius:7px;transition:filter .16s,box-shadow .16s,transform .16s;font-weight:800}
+#app button[data-ui-tone]:hover:not(:disabled),#app button[data-ui-tone]:focus-visible{filter:brightness(1.2);box-shadow:inset 0 1px 0 #fff7,0 0 12px var(--ui-edge)}
+#app button[data-ui-tone]:active:not(:disabled){transform:scale(.97)}
+#app button[data-ui-tone]:disabled{filter:grayscale(.7);opacity:.55}
+#app .central-card322[data-ui-tone]{--tile:var(--ui-base);border-left:4px solid var(--ui-edge)!important;min-height:100px}
+#app .central-card322[data-ui-tone] small{color:#f0f4fa}
+#app .central-grid322>.panel[data-ui-tone]{background:linear-gradient(145deg,var(--ui-base),#111b28 85%);border:1px solid var(--ui-edge);border-top:4px solid var(--ui-edge);border-radius:8px}
+#app .hq-main89{border:1px solid var(--trim);border-radius:10px}#app .hq-actions89 button{min-height:44px;font-style:italic}
+#app .ix-book-head,#app #ix-sim-speed{background:linear-gradient(145deg,#263e5b,#111b28);border:1px solid #7799bc;border-radius:7px;padding:5px}
+#app .ix-top #ix-camera-hint{background:#285b68;color:white;border:1px solid #8ae1ec;border-radius:5px;padding:3px 5px;font-weight:900}
+#app .play-announcement{border-radius:9px;border:2px solid #94c8ff;background:linear-gradient(145deg,#234e85,#111b28);box-shadow:0 5px 20px #0008}
+#app .play-announcement[data-kind=good]{background:linear-gradient(145deg,#17613e,#102c21);border-color:#80efa8}
+#app .play-announcement[data-kind=bad]{background:linear-gradient(145deg,#85323b,#351921);border-color:#ff9ba5}
+#app .play-announcement[data-kind=gold],#app .play-announcement[data-kind=flag]{background:linear-gradient(145deg,#805918,#302511);border-color:#ffda81}
+.ix-kick-meter330{background:linear-gradient(145deg,#493719,#172331);border:2px solid #ffda81}
+@media(orientation:portrait) and (max-width:850px){#app .central-nav322{max-height:150px;overflow:hidden;transition:max-height .25s,transform .25s,opacity .2s,margin .25s,padding .25s}#app .central-nav322.nav-hidden338{max-height:0;transform:translateY(-18px);opacity:0;margin-block:0;padding-block:0;pointer-events:none}#app .hq89{grid-template-columns:minmax(0,1fr);height:auto}#app .hq-actions89{display:flex;flex-wrap:wrap;gap:6px}#app .hq-actions89 button{flex:1 1 80px}#app .central-grid322>.panel{min-width:0;overflow-wrap:anywhere}}
+@media(prefers-reduced-motion:reduce){#app [data-ui-tone],#app .central-nav322{transition:none!important}}
+/* Broadcast polish: team identity and contextual control hints. */
+#app .ix-arena .sb53{border:1px solid #647d99;border-radius:8px;overflow:hidden;background:#101925;box-shadow:0 3px 12px #0007}
+#app .ix-arena .sb53-team{background:linear-gradient(145deg,#ffffff24,transparent 50%,#0006),var(--team);border-bottom:3px solid var(--trim);color:white;text-shadow:0 1px 3px #000,0 0 5px #000}
+#app .ix-arena .sb53-center{padding:3px 6px;background:linear-gradient(150deg,#263e5b,#101925);align-self:stretch}
+#app .ix-arena .sb53-center strong{font-variant-numeric:tabular-nums;color:#fff}
+#app .ix-arena [data-shortcut]:not([data-shortcut=""])::after{content:attr(data-shortcut);display:inline-block;margin-inline-start:6px;padding:1px 5px;border:1px solid #ffffffa0;border-radius:4px;background:#101925aa;color:white;font-size:10px;font-style:normal;line-height:1.4;vertical-align:middle}
+#app .ix-arena .ix-card[aria-selected=true],#app .ix-arena .ix-card:focus-visible{outline:2px solid #ffda81;outline-offset:-3px}
+#app .ix-arena .ix-pause-dialog{background:linear-gradient(145deg,#263e5b,#101925);border:1px solid #94c8ff;border-radius:10px}
+#app .ix-arena #ix-sim-speed:not([hidden]),#app .ix-arena #ix-continue:not([hidden]),#app .ix-arena #ix-snap-prompt:not([hidden]){animation:uiPanel338 .2s ease-out both}
+@keyframes uiPanel338{from{opacity:0;translate:0 5px}to{opacity:1;translate:0 0}}
+@media(prefers-reduced-motion:reduce){#app .ix-arena #ix-sim-speed,#app .ix-arena #ix-continue,#app .ix-arena #ix-snap-prompt{animation:none!important}}

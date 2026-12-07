@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.7", "build": 336, "name": "Mobile Layout Overhaul", "description": "Portrait franchise dashboard, readable navigation and advance controls, and color-coded Weekly Hub activities.", "file": 137});
+const RELEASE = Object.freeze({"version": "3.3.8", "build": 337, "name": "Franchise & Gameplay UI Overhaul", "description": "Color-coded gameplay and franchise controls, broadcast styling, and swipe-to-hide mobile navigation.", "file": 138});
