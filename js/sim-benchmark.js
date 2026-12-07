@@ -7,4 +7,17 @@ function benchmark(count,engine,progress=()=>{},seed=53){
  const metrics={};for(let [k,v] of Object.entries(samples)){v.sort((a,b)=>a-b);let mean=v.reduce((a,b)=>a+b,0)/v.length;metrics[k]={mean,sd:Math.sqrt(v.reduce((a,b)=>a+(b-mean)**2,0)/v.length),min:v[0],p05:v[Math.floor(v.length*.05)],p95:v[Math.floor(v.length*.95)],max:v.at(-1)};}const correlation={};for(let [k,p] of Object.entries(pairs)){let a=p.reduce((s,v)=>s+v[0],0)/count,b=p.reduce((s,v)=>s+v[1],0)/count,xx=0,yy=0,xy=0;for(let [u,v] of p){xx+=(u-a)**2;yy+=(v-b)**2;xy+=(u-a)*(v-b)}correlation[k]=xx&&yy?xy/Math.sqrt(xx*yy):null;}return {count,seed,metrics,flags,correlation,meanPlayDifference:playDiff/count,scoreHistogram:hist,completionPct:100*metrics.completions.mean/metrics.attempts.mean,sackPct:100*metrics.sacks.mean/(metrics.attempts.mean+metrics.sacks.mean)};
  }finally{Math.random=old;}}
 if(typeof module!=='undefined'){module.exports=benchmark;if(require.main===module)console.log(JSON.stringify(benchmark(Number(process.argv[2]||10000),require('./engine')),null,2));}
-else if(typeof importScripts==='function'){importScripts('names.js','attributes.js','engine.js');onmessage=e=>{try{postMessage({result:benchmark(e.data.count,{createLeague,simulate},n=>postMessage({progress:n}),e.data.seed)})}catch(err){postMessage({error:String(err)})}};}
+else if(typeof importScripts==='function'){
+ const build=296,version='2.8.13',expected='bfff61c94fe7362925187c8a6019e9a2fa47d0677c34d745df30edb742abee88';
+ onmessage=async e=>{try{
+ const startedAt=new Date().toISOString(),benchmarkId=e.data.id;
+ const urls=['names.js','attributes.js','engine.js'].map(n=>new URL(n+'?v='+build+'&run='+encodeURIComponent(benchmarkId),self.location.href));
+ const sources=await Promise.all(urls.map(async u=>{const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw Error('Dependency load failed: '+u.pathname);return r.arrayBuffer()}));
+ const engineFingerprint=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',sources[2])),b=>b.toString(16).padStart(2,'0')).join('');
+ if(engineFingerprint!==expected)throw Error('Engine fingerprint mismatch; update deployment and retry.');
+ const blobs=sources.map(b=>URL.createObjectURL(new Blob([b],{type:'text/javascript'})));
+ try{importScripts(...blobs)}finally{blobs.forEach(u=>URL.revokeObjectURL(u))}
+ const result=benchmark(e.data.count,{createLeague,simulate},n=>postMessage({progress:n}),e.data.seed);
+ postMessage({result:{...result,version,build,engineFingerprint,benchmarkId,startedAt,completedAt:new Date().toISOString()}});
+ }catch(err){postMessage({error:String(err)})}};
+}

@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "2.8.12", "build": 295, "name": "Gameplay & Menu Polish", "description": "Gameplay pause, Superstar stars, simulation balance rollback and red-zone accounting.", "file": 107});
+const RELEASE = Object.freeze({"version": "2.8.13", "build": 296, "name": "Simulation Lab Hotfix", "description": "Verified fresh benchmark engine loading and report provenance.", "file": 108});

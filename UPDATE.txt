@@ -1,2 +1,2 @@
-File 107 — v2.8.12 — Gameplay & Menu Polish
-Pause controls, Superstar button stars, selective simulation rollback and red-zone accounting.
+File 108 — v2.8.13 — Simulation Lab Hotfix
+Verified fresh benchmark engine loading and report provenance.
