@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.2.2", "build": 324, "name": "Roster Central", "description": "Visual depth charts, player comparison and contract management.", "file": 125});
+const RELEASE = Object.freeze({"version": "3.2.3", "build": 325, "name": "Coach Central", "description": "Coaching staff, schemes, coaching carousel and task delegation.", "file": 126});
