@@ -1,2 +1,2 @@
-2.8.10 — Simulation Calibration (Build 293)
-Balanced rushing and passing, corrected touchdown first downs, quick-simulation overtime and conversion diagnostics.
+2.8.11 — Simulation Refinement (Build 294)
+Situational short-yardage passing, clock tuning, expanded diagnostics and tabbed box scores.
