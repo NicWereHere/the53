@@ -1,7 +1,7 @@
 {
-  "version": "2.8.7",
-  "build": 290,
-  "name": "Cloud Save Sync Hotfix",
-  "description": "Fixed false cloud conflicts caused by reordered save data, improved save merging and mobile conflict dialog.",
-  "file": 102
+  "version": "2.8.8",
+  "build": 291,
+  "name": "Simulation Intelligence",
+  "description": "Clock-driven possessions, variable offensive tempo, situational play calling, clearer box scores and expanded simulation diagnostics.",
+  "file": 103
 }

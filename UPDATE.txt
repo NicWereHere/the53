@@ -1,2 +1,2 @@
-2.8.6 — Update & Trade Finder Hotfix (Build 289)
-Synchronized version labels, safer update retries and a prominent mobile Trade Finder button.
+2.8.8 — Simulation Intelligence (Build 291)
+Clock-driven possessions, variable offensive tempo, situational play calling, clearer box scores and expanded simulation diagnostics.
