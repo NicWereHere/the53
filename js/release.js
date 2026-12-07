@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.1.0", "build": 320, "name": "Gameplay Overhaul Preview", "description": "Ball carrier speed, blocking, receiver tracking and shared route paths.", "file": 121});
+const RELEASE = Object.freeze({"version": "3.1.1", "build": 321, "name": "Camera and Offseason Polish", "description": "Gameplay camera modes, trade restrictions, offseason styling and synchronized update metadata.", "file": 122});

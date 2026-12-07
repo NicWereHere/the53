@@ -1,7 +1,7 @@
 {
-  "version": "3.0.5",
-  "build": 319,
-  "name": "Trade Finder Recovery",
-  "description": "Season-aware trade picks and contract validation; visible search errors.",
-  "file": 120
+  "version": "3.1.1",
+  "build": 321,
+  "name": "Camera and Offseason Polish",
+  "description": "Gameplay camera modes, trade restrictions, offseason styling and synchronized update metadata.",
+  "file": 122
 }
