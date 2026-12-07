@@ -424,3 +424,18 @@ body button.universal-back:focus-visible,body button.matchup-back:focus-visible{
 @media(hover:hover){body button.universal-back:hover:not(:disabled),body button.matchup-back:hover:not(:disabled){filter:brightness(1.2)}}
 body button.universal-back:active:not(:disabled),body button.matchup-back:active:not(:disabled){transform:scale(.98)}
 @media(prefers-reduced-motion:reduce){body button.universal-back,body button.matchup-back{transition:none!important}}
+/* 3.3.12: shared athletic progression button; no layout-changing animation. */
+body #app button.advance-week3311.advance-week3311,body dialog button.advance-week3311.advance-week3311{background:linear-gradient(115deg,transparent 42%,#ffffff30 49%,transparent 56%) 140% 0/250% 100% no-repeat,linear-gradient(180deg,#df3853,#78172d)!important;font-family:Impact,'Arial Black','Arial Narrow',system-ui,sans-serif!important;font-weight:900!important;font-style:italic!important;font-stretch:condensed;letter-spacing:-.035em!important;font-size:clamp(17px,3.8vw,25px)!important;text-transform:uppercase;min-height:48px!important;border:1px solid #ff8498!important;border-radius:7px!important;animation:advanceShine341 3s ease-in-out infinite;}
+body button.advance-week3311::after{content:'';display:inline-block;width:1.15em;height:.85em;margin-left:.45em;vertical-align:-.03em;background:currentColor;clip-path:polygon(0 0,22% 0,58% 50%,22% 100%,0 100%,36% 50%,0 0,43% 0,65% 0,100% 50%,65% 100%,43% 100%,79% 50%,43% 0);animation:advanceArrow341 1.4s ease-in-out infinite;}
+@keyframes advanceShine341{0%,35%{background-position:140% 0,0 0}75%,100%{background-position:-40% 0,0 0}}
+@keyframes advanceArrow341{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+body #app button.advance-week3311.advance-week3311:disabled,body dialog button.advance-week3311.advance-week3311:disabled{background:#303741!important;border-color:#58616e!important;color:#aeb7c2!important;animation:none!important;}
+body button.advance-week3311:disabled::after{animation:none;}
+@media(prefers-reduced-motion:reduce){body #app button.advance-week3311.advance-week3311,body dialog button.advance-week3311.advance-week3311,body button.advance-week3311::after{animation:none!important;transition:none!important}}
+
+/* Shared yellow simulation variant and roster position artwork. */
+body #app button.advance-week3311.sim-gold341,body dialog button.advance-week3311.sim-gold341{background:linear-gradient(115deg,transparent 42%,#ffffff60 49%,transparent 56%) 140% 0/250% 100% no-repeat,linear-gradient(180deg,#fff044,#dca000)!important;color:#171b23!important;border-color:#fff8a5!important;}
+body #app button.advance-week3311.sim-gold341:disabled,body dialog button.advance-week3311.sim-gold341:disabled{background:#303741!important;color:#aeb7c2!important;border-color:#58616e!important;}
+#app button.position341.position341{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;color:var(--pos)!important;background:#20252d!important;border:1px solid #ffffff22!important;font-size:12px!important;font-weight:900!important;min-width:42px;padding:4px 6px!important;}
+#app button.position341 i{font-size:19px;font-style:normal;line-height:1.2;}
+#app button.position341:is(.selected92,.primary,.active,[aria-pressed=true],:hover,:focus-visible){border-color:var(--pos)!important;box-shadow:inset 0 0 12px color-mix(in srgb,var(--pos),transparent 75%);}

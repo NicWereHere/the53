@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.11", "build": 340, "name": "Crimson Ice Navigation", "description": "Unified franchise navigation, advance and back controls; Free Agency navigation fixes.", "file": 141});
+const RELEASE = Object.freeze({"version": "3.3.12", "build": 341, "name": "Navigation Polish", "description": "Animated athletic advance and simulation buttons, shared roster position icons, Free Agency scroll preservation.", "file": 142});
