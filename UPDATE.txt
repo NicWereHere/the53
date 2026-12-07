@@ -1,3 +1,3 @@
-File #116 — v3.0.1 Build 315
-Persistent Advance Week control across offseason stages; recap error recovery.
-Live mobile testing pending.
+File #135 — v3.3.5 Build 334
+Cloud Save Fix: Avoid repeated cloud save conflicts from metadata and preserved copies; remember paused synchronization.
+Live phone and laptop synchronization testing pending.

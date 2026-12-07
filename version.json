@@ -1,7 +1,7 @@
 {
-  "version": "3.3.4",
-  "build": 333,
-  "name": "Gameplay Presentation & Scramble Drill",
-  "description": "Successful kick celebration, camera shortcut indicators, and receiver scramble drill AI.",
-  "file": 134
+  "version": "3.3.5",
+  "build": 334,
+  "name": "Cloud Save Fix",
+  "description": "Avoid repeated cloud save conflicts from metadata and preserved copies; remember paused synchronization.",
+  "file": 135
 }
