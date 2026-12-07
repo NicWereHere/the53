@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.0.1", "build": 315, "name": "Offseason Navigation", "description": "Persistent Advance Week control across offseason stages; recap error recovery.", "file": 116});
+const RELEASE = Object.freeze({"version":"3.0.3","build":317,"name":"Offseason Recovery","description":"Negotiation results, free agency layout and CPU roster recovery.","file":118});

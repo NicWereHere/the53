@@ -1,7 +1,7 @@
 {
-  "version": "3.0.1",
-  "build": 315,
-  "name": "Offseason Navigation",
-  "description": "Persistent Advance Week control across offseason stages; recap error recovery.",
-  "file": 116
+  "version": "3.0.2",
+  "build": 316,
+  "name": "Re-signing Details",
+  "description": "Player portraits and details; market-based initial offers and fractional signing bonuses.",
+  "file": 117
 }
