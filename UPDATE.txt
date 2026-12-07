@@ -1,2 +1,2 @@
-2.8.1 — Contract Intelligence
-Read-only contract schedules, cap projections and Contract Lab. Live transactions disabled.
+2.8.3 — GM Intelligence (Build 286)
+Team-specific trade valuation, GM personalities, cornerstone premiums, trade shortcut, asset search/filter/sort, selected player portraits and named update notices.
