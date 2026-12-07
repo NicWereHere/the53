@@ -1,3 +1,3 @@
-3.3.16 — Draft Class Lab Update
-Build 345 · File 146
-Draft strength settings and isolated lab; specialist modal; Game Day landing; post-draft free agency; roster ratings and seasonal deltas; controller focus and advance typography.
+3.3.17 — Draft Intelligence Update
+Build 346 / File 147
+Gaussian draft generation, expanded lab CSV, CPU draft scoring, current season stats.
