@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.5", "build": 334, "name": "Cloud Save Fix", "description": "Avoid repeated cloud save conflicts from metadata and preserved copies; remember paused synchronization.", "file": 135});
+const RELEASE = Object.freeze({"version": "3.3.6", "build": 335, "name": "Cloud Sync Overhaul", "description": "Cloud request timeouts, retries, background synchronization, status details and individual franchise conflict resolution.", "file": 136});
