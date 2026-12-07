@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.2.4", "build": 326, "name": "League Central & Franchise Visual Overhaul", "description": "Team graphics, compact league screens, coach portraits and legacy displays.", "file": 127});
+const RELEASE = Object.freeze({"version": "3.2.5", "build": 327, "name": "Weekly Hub Carousel", "description": "Full-height sliding weekly activity cards with custom vector graphics.", "file": 128});
