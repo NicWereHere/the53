@@ -1,2 +1,2 @@
-2.8.11 — Simulation Refinement (Build 294)
-Situational short-yardage passing, clock tuning, expanded diagnostics and tabbed box scores.
+File 107 — v2.8.12 — Gameplay & Menu Polish
+Pause controls, Superstar button stars, selective simulation rollback and red-zone accounting.
