@@ -1,2 +1,3 @@
-3.3.13 Build 342 File 143 — Unit Identity Update
-Live news uses a public RSS relay; availability is not guaranteed. Saved articles persist in franchise saves.
+3.3.14 — Franchise Preview Update
+Build 343 · File 144
+Franchise preview, selection placeholder, scheme icons, gold hire actions and weekly activity artwork.

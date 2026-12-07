@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.13", "build": 342, "name": "Unit Identity Update", "description": "Depth chart styling, compact coaching, contract filter and shared news feed.", "file": 143});
+const RELEASE = Object.freeze({"version": "3.3.14", "build": 343, "name": "Franchise Preview Update", "description": "Franchise preview, free agent selection, scheme icons and animated weekly activities.", "file": 144});
