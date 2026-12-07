@@ -1,3 +1,2 @@
-3.3.16 — Draft Class Lab Update
-Build 345 · File 146
-Draft strength settings and isolated lab; specialist modal; Game Day landing; post-draft free agency; roster ratings and seasonal deltas; controller focus and advance typography.
+3.3.18 — Player Development & Simulation Lab
+Shared annual development, position age curves, draft tuning and 8–32 team diagnostics. Franchise lab uses simplified games and roster management, not full franchise simulation.
