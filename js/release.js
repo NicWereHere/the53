@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.6", "build": 335, "name": "Cloud Sync Overhaul", "description": "Cloud request timeouts, retries, background synchronization, status details and individual franchise conflict resolution.", "file": 136});
+const RELEASE = Object.freeze({"version": "3.3.7", "build": 336, "name": "Mobile Layout Overhaul", "description": "Portrait franchise dashboard, readable navigation and advance controls, and color-coded Weekly Hub activities.", "file": 137});

@@ -1,3 +1,3 @@
-File #136 — v3.3.6 Build 335
-Cloud request timeouts, retries, background synchronization, status details and individual franchise conflict resolution.
-Live cross-device testing pending. No new database configuration.
+File #137 — v3.3.7 Build 336
+Portrait franchise dashboard, readable navigation and advance controls, and color-coded Weekly Hub activities.
+Live portrait and desktop visual testing pending.

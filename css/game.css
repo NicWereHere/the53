@@ -313,3 +313,48 @@ body button.universal-back{display:inline-flex;align-items:center;justify-conten
 .ix-kick-meter330{background:#172331;color:#fff;border:1px solid #c6a45c;border-radius:12px;padding:24px;max-width:90vw;width:420px}.ix-kick-meter330::backdrop{background:#0009}.ix-kick-track330{position:relative;height:24px;background:linear-gradient(90deg,#903b3b,#d3a94f,#397d50);margin:20px 0;border-radius:4px}.ix-kick-track330 i{position:absolute;left:48%;width:4%;height:100%;background:#ffe49b}.ix-kick-track330 b{position:absolute;top:-4px;height:32px;width:4px;background:white;transform:translateX(-50%)}.ix-kick-meter330 button{margin:4px;padding:10px}
 
 .pad332 :focus-visible,.pad332 :focus{outline:3px solid #f3c85c!important;outline-offset:3px!important}
+
+/* Portrait franchise workspace: leave landscape and live gameplay unchanged. */
+@media (orientation:portrait) and (max-width:850px){
+ body:has(#app>.team-heading){height:100dvh;min-height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+ body:has(#app>.team-heading)>header{flex:0 0 44px;height:44px;padding:4px 64px 4px 12px!important}
+ body #app:has(>.team-heading){display:flex;flex-direction:column;flex:1;min-height:0;width:100%;max-width:none!important;margin:0;padding:10px 12px max(8px,env(safe-area-inset-bottom))!important;overflow:hidden;zoom:1!important}
+ #app>.team-heading{display:grid;grid-template-columns:34px minmax(0,1fr);gap:4px 8px;flex:none;padding-bottom:8px}
+ #app>.team-heading h1{font-size:clamp(16px,4.5vw,24px);overflow-wrap:anywhere}
+ #app>.team-heading small{grid-column:2;margin:0;font-size:12px}
+ #app .central-nav322{grid-template-columns:repeat(3,minmax(0,1fr))!important;position:static;flex:none;gap:6px;padding:4px 0;margin:6px 0 10px}
+ #app .central-nav322 button{font-size:clamp(11px,3vw,15px)!important;min-height:44px!important;padding:6px 3px!important;line-height:1.2;overflow-wrap:anywhere}
+ #app .central-nav322 button:before{margin-right:3px}
+ #app>.team-heading~#content{flex:1;min-height:0;min-width:0;width:100%;overflow:auto;scrollbar-gutter:auto;overscroll-behavior:contain}
+ #app #content:has(>.hub327){overflow:auto}
+ #app .hub327{min-height:0;gap:8px}
+ #app .hub327 .weekly-head323{display:grid;grid-template-columns:1fr;gap:6px}
+ #app .hub327 h2{font-size:clamp(22px,6vw,32px);margin:0}
+ #app .weekly-head323 button.primary{width:100%;min-height:44px;color:#fff!important;background:linear-gradient(150deg,#e93850,#96243a)!important;border:1px solid #ff8795!important;font-size:15px!important}
+ #app .hub327 .hub-rail327{min-height:210px;flex:1;gap:8px;padding:4px 0 8px}
+ #app .hub327 .hub-rail327 .central-card322{flex-basis:calc((100% - 8px)/2);padding:12px 10px;min-height:200px}
+ #app .hub327 .central-card322 strong{font-size:clamp(13px,3.7vw,19px)}
+ #app .hub327 .central-card322 small{font-size:clamp(11px,3vw,14px)}
+ #app .hub-controls327 button{min-height:44px;min-width:48px}
+ #app .hub327 .weekly-note323{font-size:11px;line-height:1.35}
+ #app .news91{flex:none;position:static;margin-top:6px;height:32px}
+ #app .central-grid322:not(.hub-rail327){grid-template-columns:repeat(2,minmax(0,1fr))}
+ #app #content .panel{min-width:0;max-width:100%;overflow-x:auto;padding:12px}
+ #app .lc-toolbar,#app .roster-tools325{flex-wrap:wrap}
+ #app .roster-split325{grid-template-columns:minmax(0,1fr)}
+ #app .lc-settings label{flex-wrap:wrap}
+}
+
+/* Activity colors across screen sizes */
+#app .hub327 .hub-rail327 button.central-card322{background:linear-gradient(0deg,#080d18e8 0%,#10172280 32%,transparent 75%),linear-gradient(145deg,#ffffff24,transparent 45%,#0004),var(--tile,#34404b)!important;border:1px solid var(--tile-accent,#c8d9ef)!important}
+#app .hub327 .hub-art327 svg{stroke:var(--tile-accent,#fff);opacity:1}
+#app .hub327 .central-card322 small{color:#f0f4fa}
+#app .hub327 .central-card322:focus-visible,#app .hub327 .central-card322:hover{outline:2px solid var(--tile-accent);outline-offset:-3px;filter:brightness(1.15)}
+#app .hub-reviewed337 strong{color:#a4f5b9}
+@media (orientation:portrait) and (max-width:850px){
+ #app>.team-heading img{width:34px;height:34px;grid-row:1 / span 2}
+ #app>.team-heading h1{grid-column:2}
+ #app .weekly-head323 button{width:100%;min-height:44px;color:#fff!important;font-size:15px!important}
+ #app .weekly-head323 button:disabled{color:#d2d7df!important;background:#343c48!important;opacity:.8}
+ #app .hub327 .hub-rail327{padding-inline:0}
+}
