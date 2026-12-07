@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "2.8.0", "build": 283, "name": "Trade Intelligence"});
+const RELEASE = Object.freeze({"version": "2.8.1", "build": 284, "name": "Contract Intelligence"});

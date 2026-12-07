@@ -1,2 +1,2 @@
-2.7.9 — Game Day Polish
-Shared Play, Watch, Sim and Back button styling and animations.
+2.8.1 — Contract Intelligence
+Read-only contract schedules, cap projections and Contract Lab. Live transactions disabled.
