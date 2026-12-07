@@ -1,3 +1,2 @@
-File #142 — v3.3.12 Build 341
-Animated athletic advance and simulation buttons, shared roster position icons, Free Agency scroll preservation.
-Live visual testing pending.
+3.3.13 Build 342 File 143 — Unit Identity Update
+Live news uses a public RSS relay; availability is not guaranteed. Saved articles persist in franchise saves.

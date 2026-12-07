@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.12", "build": 341, "name": "Navigation Polish", "description": "Animated athletic advance and simulation buttons, shared roster position icons, Free Agency scroll preservation.", "file": 142});
+const RELEASE = Object.freeze({"version": "3.3.13", "build": 342, "name": "Unit Identity Update", "description": "Depth chart styling, compact coaching, contract filter and shared news feed.", "file": 143});
