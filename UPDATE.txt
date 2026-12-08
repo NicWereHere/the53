@@ -1,2 +1,2 @@
-3.3.38 / Build 367 / File 168
-Run BETA-MANAGEMENT.sql after previous beta SQL. Admin-only founder awards and profile badge. Live tests pending.
+3.3.39 / Build 368 / File 169
+Run BETA-FOUNDERS.sql after BETA-MANAGEMENT.sql. Founder crest, numbers, collector card and welcome experience. Live testing pending.

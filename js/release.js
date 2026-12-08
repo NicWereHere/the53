@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.38", "build": 367, "name": "Beta Management Hotfix", "description": "Admin Founding Players tab, secure badge awards and account profile badge.", "file": 168});
+const RELEASE = Object.freeze({"version": "3.3.39", "build": 368, "name": "The Founders Update", "description": "Collector crest, founder numbers, welcome experience and profile rewards.", "file": 169});
