@@ -1,2 +1,2 @@
-3.5.0-rc4 — Roster Interface Update
-Private test candidate. Browser validation pending.
+3.5.0-rc5 — Player Management Update
+Free agency, player card and contract negotiation interface.
