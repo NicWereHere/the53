@@ -1,2 +1,2 @@
-3.5.0-rc2 — Gameplay Balance & Team Selection
-Private test candidate. New team selection and pursuit correction; browser testing pending.
+3.5.0-rc4 — Roster Interface Update
+Private test candidate. Browser validation pending.

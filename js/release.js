@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version":"3.5.0-rc3","build":416,"file":217,"name":"Franchise Interface Update","description":"League selection and horizontal weekly hub cards."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc4", "build": 417, "file": 218, "name": "Roster Interface Update", "description": "Visual depth chart, trade board and trade asset selector redesign."});

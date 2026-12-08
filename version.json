@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc2",
-  "build": 415,
-  "file": 216,
-  "name": "Gameplay Balance & Team Selection",
-  "description": "Redesigned franchise team selection and defensive pursuit speed correction."
+  "version": "3.5.0-rc4",
+  "build": 417,
+  "file": 218,
+  "name": "Roster Interface Update",
+  "description": "Visual depth chart, trade board and trade asset selector redesign."
 }
