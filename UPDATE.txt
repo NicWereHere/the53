@@ -1,3 +1,6 @@
+3.3.25 / Build 354 / File 155 — Cloud Upload Hotfix
+120-second uploads, request timings, payload size and interrupted upload verification.
+
 3.3.24 / Build 353 / File 154 — Cloud Reliability Update
 Read before cloud writes, reconcile changed revisions, bounded requests and detailed diagnostics. Added Diamond Wrist.
 
