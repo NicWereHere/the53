@@ -1,0 +1,11 @@
+{
+  "work": {
+    "year": 2027,
+    "user": 0,
+    "next": "draft",
+    "round": 3
+  },
+  "picks": 224,
+  "cursor": 0,
+  "selectionRetest": "timeout"
+}

@@ -1,2 +1,2 @@
-3.4.16 — Resumable Financial Stress Testing
-Verified checkpoint resume and recorded two seeded offseason results.
+3.5.0-rc1 — Gameplay Overhaul
+Private test candidate. CPU and interactive prototypes integrated; existing saves and hands-on gameplay not yet validated.

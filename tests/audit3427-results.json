@@ -1,0 +1,1118 @@
+{
+  "kind": "original",
+  "seed": 13,
+  "years": [
+    {
+      "year": 2026,
+      "stage": "complete",
+      "retained": [
+        35,
+        43,
+        36,
+        36,
+        36,
+        39,
+        39,
+        42,
+        39,
+        39,
+        36,
+        37,
+        33,
+        42,
+        37,
+        39,
+        37,
+        37,
+        38,
+        40,
+        40,
+        40,
+        39,
+        39,
+        34,
+        38,
+        40,
+        36,
+        42,
+        36,
+        38,
+        40
+      ],
+      "market": [
+        {
+          "round": 1,
+          "remaining": 357,
+          "bidding": {
+            "0": {
+              "retained": 3,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 35,
+              "offers": 10,
+              "currentReserve": 472,
+              "capRejected": 472
+            },
+            "1": {
+              "retained": 2,
+              "retentionPreferenceRejected": 10,
+              "preferenceRejected": 114,
+              "offers": 3
+            },
+            "2": {
+              "retained": 3,
+              "retentionPreferenceRejected": 3,
+              "preferenceRejected": 131,
+              "offers": 9,
+              "currentReserve": 336,
+              "capRejected": 336
+            },
+            "3": {
+              "retained": 2,
+              "retentionPreferenceRejected": 8,
+              "preferenceRejected": 139,
+              "offers": 10
+            },
+            "4": {
+              "retained": 2,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 119,
+              "offers": 9,
+              "currentReserve": 361,
+              "capRejected": 361
+            },
+            "5": {
+              "retained": 2,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 37,
+              "offers": 7,
+              "currentReserve": 21,
+              "capRejected": 21
+            },
+            "6": {
+              "retained": 4,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 68,
+              "offers": 7
+            },
+            "7": {
+              "retained": 6,
+              "retentionPreferenceRejected": 5,
+              "preferenceRejected": 121,
+              "offers": 4
+            },
+            "8": {
+              "retentionPreferenceRejected": 6,
+              "retained": 6,
+              "preferenceRejected": 102,
+              "offers": 7
+            },
+            "9": {
+              "currentReserve": 395,
+              "retentionCapRejected": 2,
+              "retained": 1,
+              "preferenceRejected": 83,
+              "offers": 2,
+              "capRejected": 393
+            },
+            "10": {
+              "retained": 2,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 18,
+              "offers": 10
+            },
+            "11": {
+              "retained": 4,
+              "retentionPreferenceRejected": 9,
+              "preferenceRejected": 129,
+              "offers": 9
+            },
+            "12": {
+              "retentionPreferenceRejected": 2,
+              "preferenceRejected": 15,
+              "offers": 12,
+              "currentReserve": 498,
+              "capRejected": 498
+            },
+            "13": {
+              "retained": 6,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 109,
+              "offers": 4
+            },
+            "14": {
+              "retained": 4,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 33,
+              "offers": 9
+            },
+            "15": {
+              "retained": 5,
+              "retentionPreferenceRejected": 5,
+              "preferenceRejected": 89,
+              "offers": 7
+            },
+            "16": {
+              "retained": 3,
+              "retentionPreferenceRejected": 10,
+              "preferenceRejected": 170,
+              "offers": 9
+            },
+            "17": {
+              "retained": 3,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 22,
+              "offers": 9
+            },
+            "18": {
+              "retained": 5,
+              "retentionPreferenceRejected": 2,
+              "preferenceRejected": 61,
+              "offers": 8
+            },
+            "19": {
+              "retained": 5,
+              "retentionPreferenceRejected": 12,
+              "preferenceRejected": 129,
+              "offers": 6
+            },
+            "20": {
+              "retained": 4,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 196,
+              "offers": 6,
+              "currentReserve": 19,
+              "capRejected": 19
+            },
+            "21": {
+              "retained": 3,
+              "retentionPreferenceRejected": 8,
+              "preferenceRejected": 240,
+              "offers": 4,
+              "currentReserve": 176,
+              "capRejected": 176
+            },
+            "22": {
+              "retained": 4,
+              "retentionPreferenceRejected": 5,
+              "currentReserve": 302,
+              "retentionCapRejected": 1,
+              "preferenceRejected": 152,
+              "capRejected": 301,
+              "offers": 1
+            },
+            "23": {
+              "retentionPreferenceRejected": 5,
+              "retained": 3,
+              "preferenceRejected": 133,
+              "offers": 7
+            },
+            "24": {
+              "retentionPreferenceRejected": 12,
+              "preferenceRejected": 16,
+              "offers": 12
+            },
+            "25": {
+              "retained": 1,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 159,
+              "offers": 8,
+              "currentReserve": 3,
+              "capRejected": 3
+            },
+            "26": {
+              "retained": 7,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 28,
+              "offers": 6
+            },
+            "27": {
+              "retentionPreferenceRejected": 8,
+              "retained": 1,
+              "preferenceRejected": 81,
+              "offers": 10
+            },
+            "28": {
+              "retained": 7,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 70,
+              "offers": 4
+            },
+            "29": {
+              "retentionPreferenceRejected": 4,
+              "retained": 2,
+              "preferenceRejected": 114,
+              "offers": 10
+            },
+            "30": {
+              "retentionPreferenceRejected": 7,
+              "retained": 3,
+              "preferenceRejected": 24,
+              "offers": 8
+            },
+            "31": {
+              "retained": 4,
+              "retentionPreferenceRejected": 3,
+              "preferenceRejected": 121,
+              "offers": 6
+            }
+          },
+          "sizes": [
+            35,
+            43,
+            36,
+            36,
+            37,
+            39,
+            39,
+            42,
+            39,
+            39,
+            38,
+            38,
+            34,
+            42,
+            37,
+            40,
+            37,
+            37,
+            38,
+            40,
+            40,
+            40,
+            39,
+            39,
+            35,
+            38,
+            40,
+            37,
+            42,
+            37,
+            38,
+            40
+          ]
+        },
+        {
+          "round": 2,
+          "remaining": 353,
+          "bidding": {
+            "0": {
+              "retained": 3,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 58,
+              "offers": 16,
+              "currentReserve": 472,
+              "capRejected": 472
+            },
+            "1": {
+              "retained": 2,
+              "retentionPreferenceRejected": 10,
+              "preferenceRejected": 227,
+              "offers": 5
+            },
+            "2": {
+              "retained": 3,
+              "retentionPreferenceRejected": 3,
+              "preferenceRejected": 246,
+              "offers": 13,
+              "currentReserve": 338,
+              "capRejected": 338
+            },
+            "3": {
+              "retained": 2,
+              "retentionPreferenceRejected": 8,
+              "preferenceRejected": 256,
+              "offers": 14
+            },
+            "4": {
+              "retained": 2,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 242,
+              "offers": 13,
+              "currentReserve": 361,
+              "capRejected": 361
+            },
+            "5": {
+              "retained": 2,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 69,
+              "offers": 8,
+              "currentReserve": 22,
+              "capRejected": 22
+            },
+            "6": {
+              "retained": 4,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 68,
+              "offers": 7
+            },
+            "7": {
+              "retained": 6,
+              "retentionPreferenceRejected": 5,
+              "preferenceRejected": 236,
+              "offers": 5
+            },
+            "8": {
+              "retentionPreferenceRejected": 6,
+              "retained": 6,
+              "preferenceRejected": 202,
+              "offers": 9
+            },
+            "9": {
+              "currentReserve": 859,
+              "retentionCapRejected": 2,
+              "retained": 1,
+              "preferenceRejected": 120,
+              "offers": 2,
+              "capRejected": 857
+            },
+            "10": {
+              "retained": 2,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 18,
+              "offers": 10
+            },
+            "11": {
+              "retained": 4,
+              "retentionPreferenceRejected": 9,
+              "preferenceRejected": 129,
+              "offers": 9
+            },
+            "12": {
+              "retentionPreferenceRejected": 2,
+              "preferenceRejected": 30,
+              "offers": 12,
+              "currentReserve": 980,
+              "capRejected": 980
+            },
+            "13": {
+              "retained": 6,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 216,
+              "offers": 6
+            },
+            "14": {
+              "retained": 4,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 33,
+              "offers": 9
+            },
+            "15": {
+              "retained": 5,
+              "retentionPreferenceRejected": 5,
+              "preferenceRejected": 188,
+              "offers": 10
+            },
+            "16": {
+              "retained": 3,
+              "retentionPreferenceRejected": 10,
+              "preferenceRejected": 170,
+              "offers": 9
+            },
+            "17": {
+              "retained": 3,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 22,
+              "offers": 9
+            },
+            "18": {
+              "retained": 5,
+              "retentionPreferenceRejected": 2,
+              "preferenceRejected": 61,
+              "offers": 8
+            },
+            "19": {
+              "retained": 5,
+              "retentionPreferenceRejected": 12,
+              "preferenceRejected": 129,
+              "offers": 6
+            },
+            "20": {
+              "retained": 4,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 196,
+              "offers": 6,
+              "currentReserve": 19,
+              "capRejected": 19
+            },
+            "21": {
+              "retained": 3,
+              "retentionPreferenceRejected": 8,
+              "preferenceRejected": 422,
+              "offers": 4,
+              "currentReserve": 413,
+              "capRejected": 413
+            },
+            "22": {
+              "retained": 4,
+              "retentionPreferenceRejected": 5,
+              "currentReserve": 620,
+              "retentionCapRejected": 1,
+              "preferenceRejected": 287,
+              "capRejected": 619,
+              "offers": 1
+            },
+            "23": {
+              "retentionPreferenceRejected": 5,
+              "retained": 3,
+              "preferenceRejected": 133,
+              "offers": 7
+            },
+            "24": {
+              "retentionPreferenceRejected": 12,
+              "preferenceRejected": 36,
+              "offers": 13
+            },
+            "25": {
+              "retained": 1,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 159,
+              "offers": 8,
+              "currentReserve": 3,
+              "capRejected": 3
+            },
+            "26": {
+              "retained": 7,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 28,
+              "offers": 6
+            },
+            "27": {
+              "retentionPreferenceRejected": 8,
+              "retained": 1,
+              "preferenceRejected": 81,
+              "offers": 10
+            },
+            "28": {
+              "retained": 7,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 70,
+              "offers": 4
+            },
+            "29": {
+              "retentionPreferenceRejected": 4,
+              "retained": 2,
+              "preferenceRejected": 234,
+              "offers": 12
+            },
+            "30": {
+              "retentionPreferenceRejected": 7,
+              "retained": 3,
+              "preferenceRejected": 24,
+              "offers": 8
+            },
+            "31": {
+              "retained": 4,
+              "retentionPreferenceRejected": 3,
+              "preferenceRejected": 121,
+              "offers": 6
+            }
+          },
+          "sizes": [
+            35,
+            45,
+            36,
+            36,
+            37,
+            39,
+            39,
+            42,
+            39,
+            39,
+            38,
+            38,
+            34,
+            42,
+            37,
+            41,
+            37,
+            37,
+            38,
+            40,
+            40,
+            40,
+            39,
+            39,
+            36,
+            38,
+            40,
+            37,
+            42,
+            37,
+            38,
+            40
+          ]
+        },
+        {
+          "round": 3,
+          "remaining": 205,
+          "bidding": {
+            "0": {
+              "retained": 3,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 58,
+              "offers": 16,
+              "currentReserve": 472,
+              "capRejected": 472
+            },
+            "1": {
+              "retained": 2,
+              "retentionPreferenceRejected": 10,
+              "preferenceRejected": 233,
+              "offers": 6
+            },
+            "2": {
+              "retained": 3,
+              "retentionPreferenceRejected": 3,
+              "preferenceRejected": 246,
+              "offers": 13,
+              "currentReserve": 338,
+              "capRejected": 338
+            },
+            "3": {
+              "retained": 2,
+              "retentionPreferenceRejected": 8,
+              "preferenceRejected": 258,
+              "offers": 16
+            },
+            "4": {
+              "retained": 2,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 247,
+              "offers": 15,
+              "currentReserve": 361,
+              "capRejected": 361
+            },
+            "5": {
+              "retained": 2,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 69,
+              "offers": 8,
+              "currentReserve": 22,
+              "capRejected": 22
+            },
+            "6": {
+              "retained": 4,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 72,
+              "offers": 8
+            },
+            "7": {
+              "retained": 6,
+              "retentionPreferenceRejected": 5,
+              "preferenceRejected": 236,
+              "offers": 5
+            },
+            "8": {
+              "retentionPreferenceRejected": 6,
+              "retained": 6,
+              "preferenceRejected": 206,
+              "offers": 10
+            },
+            "9": {
+              "currentReserve": 1352,
+              "retentionCapRejected": 2,
+              "retained": 1,
+              "preferenceRejected": 131,
+              "offers": 2,
+              "capRejected": 1350
+            },
+            "10": {
+              "retained": 2,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 21,
+              "offers": 12
+            },
+            "11": {
+              "retained": 4,
+              "retentionPreferenceRejected": 9,
+              "preferenceRejected": 137,
+              "offers": 11
+            },
+            "12": {
+              "retentionPreferenceRejected": 2,
+              "preferenceRejected": 38,
+              "offers": 12,
+              "currentReserve": 1463,
+              "capRejected": 1463
+            },
+            "13": {
+              "retained": 6,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 216,
+              "offers": 6
+            },
+            "14": {
+              "retained": 4,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 33,
+              "offers": 9
+            },
+            "15": {
+              "retained": 5,
+              "retentionPreferenceRejected": 5,
+              "preferenceRejected": 188,
+              "offers": 10
+            },
+            "16": {
+              "retained": 3,
+              "retentionPreferenceRejected": 10,
+              "preferenceRejected": 170,
+              "offers": 9
+            },
+            "17": {
+              "retained": 3,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 22,
+              "offers": 9
+            },
+            "18": {
+              "retained": 5,
+              "retentionPreferenceRejected": 2,
+              "preferenceRejected": 61,
+              "offers": 8
+            },
+            "19": {
+              "retained": 5,
+              "retentionPreferenceRejected": 12,
+              "preferenceRejected": 129,
+              "offers": 6
+            },
+            "20": {
+              "retained": 4,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 196,
+              "offers": 6,
+              "currentReserve": 19,
+              "capRejected": 19
+            },
+            "21": {
+              "retained": 3,
+              "retentionPreferenceRejected": 8,
+              "preferenceRejected": 430,
+              "offers": 4,
+              "currentReserve": 908,
+              "capRejected": 908
+            },
+            "22": {
+              "retained": 4,
+              "retentionPreferenceRejected": 5,
+              "currentReserve": 1124,
+              "retentionCapRejected": 1,
+              "preferenceRejected": 293,
+              "capRejected": 1123,
+              "offers": 1
+            },
+            "23": {
+              "retentionPreferenceRejected": 5,
+              "retained": 3,
+              "preferenceRejected": 139,
+              "offers": 8
+            },
+            "24": {
+              "retentionPreferenceRejected": 12,
+              "preferenceRejected": 36,
+              "offers": 13
+            },
+            "25": {
+              "retained": 1,
+              "retentionPreferenceRejected": 6,
+              "preferenceRejected": 159,
+              "offers": 8,
+              "currentReserve": 3,
+              "capRejected": 3
+            },
+            "26": {
+              "retained": 7,
+              "retentionPreferenceRejected": 4,
+              "preferenceRejected": 28,
+              "offers": 6
+            },
+            "27": {
+              "retentionPreferenceRejected": 8,
+              "retained": 1,
+              "preferenceRejected": 81,
+              "offers": 11
+            },
+            "28": {
+              "retained": 7,
+              "retentionPreferenceRejected": 7,
+              "preferenceRejected": 70,
+              "offers": 4
+            },
+            "29": {
+              "retentionPreferenceRejected": 4,
+              "retained": 2,
+              "preferenceRejected": 241,
+              "offers": 16
+            },
+            "30": {
+              "retentionPreferenceRejected": 7,
+              "retained": 3,
+              "preferenceRejected": 24,
+              "offers": 8
+            },
+            "31": {
+              "retained": 4,
+              "retentionPreferenceRejected": 3,
+              "preferenceRejected": 121,
+              "offers": 6
+            }
+          },
+          "sizes": [
+            40,
+            46,
+            40,
+            41,
+            44,
+            45,
+            43,
+            42,
+            46,
+            41,
+            42,
+            45,
+            43,
+            45,
+            46,
+            45,
+            41,
+            42,
+            42,
+            46,
+            43,
+            43,
+            40,
+            42,
+            44,
+            42,
+            46,
+            43,
+            42,
+            43,
+            45,
+            45
+          ]
+        }
+      ],
+      "invalid": [],
+      "recruitment": {
+        "0": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "1": {
+          "upgrades": [
+            {
+              "signed": "12-DT-3",
+              "released": "1-DT-3",
+              "dead": 0
+            },
+            {
+              "signed": "12-DE-2",
+              "released": "1-DE-0",
+              "dead": 0
+            },
+            {
+              "signed": "21-CB-4",
+              "released": "1-CB-0",
+              "dead": 116051
+            }
+          ],
+          "extensions": []
+        },
+        "2": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "3": {
+          "upgrades": [
+            {
+              "signed": "0-C-0",
+              "released": "3-C-0",
+              "dead": 0
+            },
+            {
+              "signed": "11-WR-3",
+              "released": "3-WR-5",
+              "dead": 175786
+            },
+            {
+              "signed": "22-SS-1",
+              "released": "rookie-2027-260",
+              "dead": 777865
+            }
+          ],
+          "extensions": []
+        },
+        "4": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "5": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "6": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "7": {
+          "upgrades": [
+            {
+              "signed": "12-LT-0",
+              "released": "7-LT-0",
+              "dead": 99539
+            },
+            {
+              "signed": "15-CB-0",
+              "released": "rookie-2027-188",
+              "dead": 1005842
+            },
+            {
+              "signed": "18-LG-0",
+              "released": "7-LG-0",
+              "dead": 124048
+            }
+          ],
+          "extensions": []
+        },
+        "8": {
+          "upgrades": [
+            {
+              "signed": "31-QB-2",
+              "released": "8-QB-1",
+              "dead": 305956
+            },
+            {
+              "signed": "20-QB-2",
+              "released": "8-QB-0",
+              "dead": 929169
+            },
+            {
+              "signed": "25-C-1",
+              "released": "8-C-1",
+              "dead": 323957
+            }
+          ],
+          "extensions": []
+        },
+        "9": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "10": {
+          "upgrades": [
+            {
+              "signed": "17-WR-4",
+              "released": "rookie-2027-195",
+              "dead": 1049737
+            },
+            {
+              "signed": "27-RB-0",
+              "released": "rookie-2027-281",
+              "dead": 781603
+            }
+          ],
+          "extensions": []
+        },
+        "11": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "12": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "13": {
+          "upgrades": [
+            {
+              "signed": "24-RB-3",
+              "released": "13-RB-1",
+              "dead": 196839
+            },
+            {
+              "signed": "31-FS-1",
+              "released": "13-FS-0",
+              "dead": 139022
+            }
+          ],
+          "extensions": []
+        },
+        "14": {
+          "upgrades": [
+            {
+              "signed": "31-RT-1",
+              "released": "14-RT-1",
+              "dead": 93810
+            }
+          ],
+          "extensions": []
+        },
+        "15": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "16": {
+          "upgrades": [],
+          "extensions": [
+            {
+              "id": "16-C-1",
+              "annual": 11214946
+            },
+            {
+              "id": "16-RT-1",
+              "annual": 11177765
+            }
+          ]
+        },
+        "17": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "18": {
+          "upgrades": [],
+          "extensions": [
+            {
+              "id": "18-RT-1",
+              "annual": 10560701
+            }
+          ]
+        },
+        "19": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "20": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "21": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "22": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "23": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "24": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "25": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "26": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "27": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "28": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "29": {
+          "upgrades": [],
+          "extensions": []
+        },
+        "30": {
+          "upgrades": [],
+          "extensions": [
+            {
+              "id": "30-WR-5",
+              "annual": 14134761
+            }
+          ]
+        },
+        "31": {
+          "upgrades": [],
+          "extensions": []
+        }
+      },
+      "baseUtilization": [
+        1.0860342687213718,
+        0.7117110219028518,
+        0.9371246503103565,
+        0.8274726928943892,
+        0.9748593928446937,
+        1.0110324801936155,
+        0.8827309758457088,
+        0.807411677935085,
+        0.8786612115120112,
+        0.9790934659514371,
+        0.8221269902115269,
+        0.9114655024958568,
+        0.9694759589717659,
+        0.6178657664086673,
+        0.8350991183547936,
+        0.8381191864809947,
+        0.9357515754237601,
+        0.9263320169214269,
+        0.8786870937844947,
+        0.7412014773428396,
+        1.0058806281980257,
+        1.0516561615720545,
+        1.0269221087777411,
+        0.7193595155388325,
+        0.8192751741932731,
+        0.9987391698875927,
+        0.8813559024984188,
+        0.6749825988920938,
+        0.8069005164501558,
+        0.8420588617408405,
+        0.8340796669901273,
+        0.8116636268629531
+      ],
+      "capSpace": [
+        3992961,
+        221153095,
+        36546618,
+        69609119,
+        50675247,
+        19111583,
+        130233619,
+        103458428,
+        61231427,
+        8774793,
+        91134825,
+        83884577,
+        25496320,
+        215183808,
+        123129085,
+        133355735,
+        67884752,
+        42272508,
+        55520618,
+        183774379,
+        12735290,
+        13966398,
+        6398421,
+        150400108,
+        133438005,
+        24013988,
+        101487500,
+        196570468,
+        128284712,
+        84615747,
+        96437456,
+        104446153
+      ],
+      "avgSpace": 86850554.46875,
+      "deadMoney": 6244507
+    }
+  ],
+  "rng": 3176522023,
+  "work": {
+    "year": 2027,
+    "user": 0,
+    "next": "fa",
+    "round": 1
+  }
+}

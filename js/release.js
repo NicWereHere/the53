@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.4.16", "build": 397, "file": 198, "name": "Resumable Financial Stress Testing", "description": "Verified checkpoint resume and recorded two seeded offseason results."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc1", "build": 414, "file": 215, "name": "Gameplay Overhaul \u2014 Test Candidate", "description": "Experimental CPU and interactive gameplay integration."});

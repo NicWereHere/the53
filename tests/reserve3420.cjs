@@ -1,0 +1,3 @@
+const A=require('node:assert/strict'),C=require('../js/cpu344'),F=require('../js/finance340');
+const year=2027,cap=300e6,min=F.min(cap,0),team={roster:Array.from({length:49},(_,id)=>({id,salary:2}))},contract={years:[{year,base:min,bonus:0}]},offers=[{player:100,contract},{player:101,contract}],args={team,player:{id:102},contract,offers,year,cap:()=>cap,leagueCap:cap,picks:[],teams:32,window:'Balanced',payroll:()=>cap-cap*.025-4*min};
+A(C.legal(args));A(!C.legal({...args,payroll:()=>args.payroll()+1}));A(C.legal({...args,offers:[]}));A(!C.legal({...args,contract:{years:[{year,base:min+1,bonus:0}]}}));console.log('4 reserve assertions passed');
