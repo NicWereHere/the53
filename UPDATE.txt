@@ -1,2 +1,2 @@
-3.3.36 / Build 365 / File 166
-Background resume hotfix: poster fallback, fresh video frames, fade-in, stale callback invalidation. Live Safari testing pending. No save or database changes.
+3.3.37 / Build 366 / File 167
+Run BETA-EXPERIENCE.sql before deploying. Feedback tracking, admin notes and filters, founder awards, practice exhibition and mobile settings polish. Live tests pending.

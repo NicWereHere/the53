@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.36", "build": 365, "name": "Background Stability Hotfix", "description": "Keep poster visible during video resume and reveal after fresh decoded frames.", "file": 166});
+const RELEASE = Object.freeze({"version": "3.3.37", "build": 366, "name": "Beta Experience", "description": "Feedback polish, tracking, admin filters and notes, founder awards and practice game.", "file": 167});
