@@ -1,3 +1,2 @@
-3.3.33 — Crimson Ice Animated Background
-Build 362 | File 163
-Persistent muted background across menus; static poster on Low or reduced motion; paused in gameplay and hidden tabs. Native looping; no crossfade.
+3.3.35 / Build 364 / File 165
+Beta feedback and administrator review require BETA-SETUP.sql. Guided tutorial added. No save schema changes. Existing developer hold remains local and is not an admin authorization mechanism. Live backend testing pending.

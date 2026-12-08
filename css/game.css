@@ -518,3 +518,12 @@ body,body :is(button,input,select,textarea,dialog,h1,h2,h3,h4,p,small,label,tabl
 #crimson-background333 video{width:100%;height:100%;object-fit:cover;display:block;opacity:0}#crimson-background333.playing video{opacity:1}#crimson-background333:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#10171e88,#10171e55);pointer-events:none}
 body.crimson-bg333{isolation:isolate;background:#10171e!important}body.crimson-bg333 #crimson-background333{display:block}body.crimson-bg333 .game-menu{background:transparent!important}body.crimson-bg333 .game-menu:before,body.crimson-bg333 .game-menu .stadium-life,body.crimson-bg333 .game-menu .menu-video{display:none!important}
 @media(prefers-reduced-motion:reduce){#crimson-background333 video{display:none!important}}
+
+/* 3.3.34 franchise icon visibility */
+#app .legacy314 .legacy89-card.teal334{--accent:#8de0d5;background:radial-gradient(ellipse at 50% 32%,#385e61,#14171e 78%)}
+#app .legacy314 .legacy89-card.red{background:radial-gradient(ellipse at 50% 32%,#74434c,#14171e 78%)}
+#app .legacy314 .legacy-art314{width:100%;height:clamp(112px,18vw,220px);object-fit:contain;filter:drop-shadow(0 0 8px #ffffff45) drop-shadow(0 0 16px var(--accent));transition:transform .25s ease,filter .25s ease;}
+#app .legacy314 .legacy89-card:hover:not(:disabled) .legacy-art314,#app .legacy314 .legacy89-card:focus-visible .legacy-art314{transform:translateY(-5px) scale(1.035);filter:drop-shadow(0 0 10px #ffffff65) drop-shadow(0 0 20px var(--accent))}
+#app .legacy314 .legacy89-card:active:not(:disabled) .legacy-art314{transform:scale(.96)}
+@media(max-width:700px){#app .legacy314 .legacy-art314{height:120px}}
+@media(prefers-reduced-motion:reduce){#app .legacy314 .legacy-art314{transition:none;transform:none!important}}
