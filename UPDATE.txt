@@ -1,1 +1,1 @@
-3.5.0-rc7-preview4 — Restore account identity without automatic startup cloud transfers. Open verified local franchises without requiring cloud confirmation. Use Sync Profile to initiate cloud synchronization.
+3.5.0-rc7-preview5 — Live sync stages and cancellation, revision-only checks, cached comparisons and bounded cloud requests. Failed syncs require manual retry.

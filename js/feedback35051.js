@@ -10,9 +10,9 @@
   if(active.has(key))return;active.add(key);
   const b=clicked||document.activeElement,button=b?.tagName==='BUTTON'?b:null;
   const wasDisabled=button?.disabled;if(button){button.disabled=true;button.setAttribute('aria-busy','true');}
-  let el=notice(label);try{await frame();const result=await fn();if(finish){const msg=finish(result);el.remove();el=notice(msg.text,msg.state);setTimeout(()=>el.remove(),3500)}else el.remove();return result;}
+  let el=notice(label),tick; if(key==='sync'){const start=Date.now(),msg=document.createElement('span'),cancel=document.createElement('button');cancel.textContent='Cancel';cancel.onclick=()=>{cancel.disabled=true;cancelCloudSync()};el.replaceChildren(msg,cancel);tick=setInterval(()=>{msg.textContent=(cloudCancel?'Stopping safely':cloudPhase==='Idle'?'Preparing sync':cloudPhase)+' · '+Math.floor((Date.now()-start)/1000)+'s'},250);msg.textContent=label;}try{await frame();const result=await fn();if(finish){const msg=finish(result);el.remove();el=notice(msg.text,msg.state);setTimeout(()=>el.remove(),3500)}else el.remove();return result;}
   catch(e){el.remove();el=notice(e.message||'Action failed. Try again.','error');setTimeout(()=>el.remove(),5000);console.error(e);}
-  finally{active.delete(key);if(button?.isConnected){button.disabled=wasDisabled;button.removeAttribute('aria-busy');}}
+  finally{clearInterval(tick);if(key==='sync'){cloudDeadline=0;cloudProgressCache=new WeakMap();cloudCancel=false;}active.delete(key);if(button?.isConnected){button.disabled=wasDisabled;button.removeAttribute('aria-busy');}}
  }
  const sync=syncCloud;syncCloud=function(manual=false,silent=false){if(!manual||silent)return sync(manual,silent);return run('sync','SYNCING FRANCHISES…',()=>sync(manual,silent),ok=>({text:ok?'SYNC COMPLETE':pendingCloud?'SYNC NEEDS REVIEW':cloudOutcome||'SYNC NOT CONFIRMED — RETRY',state:ok?'success':'error'}));};
  const load=loadSlot;loadSlot=function(...a){return run('load','LOADING FRANCHISE…',()=>load(...a));};
