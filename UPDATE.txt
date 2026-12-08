@@ -1,2 +1,2 @@
-3.5.0-rc1 — Gameplay Overhaul
-Private test candidate. CPU and interactive prototypes integrated; existing saves and hands-on gameplay not yet validated.
+3.5.0-rc2 — Gameplay Balance & Team Selection
+Private test candidate. New team selection and pursuit correction; browser testing pending.

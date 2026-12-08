@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc1", "build": 414, "file": 215, "name": "Gameplay Overhaul \u2014 Test Candidate", "description": "Experimental CPU and interactive gameplay integration."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc2", "build": 415, "file": 216, "name": "Gameplay Balance & Team Selection", "description": "Redesigned franchise team selection and defensive pursuit speed correction."});
