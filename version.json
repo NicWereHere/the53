@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc7-preview1",
-  "build": 420,
-  "file": 221,
-  "name": "League & Roster Management Preview",
-  "description": "Partial interface candidate: roster, schedule, medical center, draft header and compact cloud dialog."
+  "version": "3.5.0-rc7-preview2",
+  "build": 421,
+  "file": 222,
+  "name": "Emergency Storage Recovery",
+  "description": "Retry database initialization and verify write access before enabling franchise mode."
 }
