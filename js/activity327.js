@@ -8,4 +8,4 @@ simDraft308=function(all=false){return runActivity327('SIMULATING DRAFT',progres
 // Observe existing cloud status; no changes to network or save format.
 let cloudToast327=null,cloudToastTimer327=null,cloudWas327=false;
 function cloudActivity327(){const active=busy||cloudConnecting;if(active===cloudWas327)return;cloudWas327=active;clearTimeout(cloudToastTimer327);if(!cloudToast327){cloudToast327=document.createElement('div');cloudToast327.className='cloud-toast327';cloudToast327.setAttribute('role','status');document.body.append(cloudToast327)}cloudToast327.hidden=false;cloudToast327.textContent=active?'◌  SYNCHRONIZING CLOUD SAVE':pendingCloud?'Cloud conflict needs review':lastCloudError||dirty?'Cloud sync delayed · local save retained':'✓  CLOUD SYNC COMPLETE';if(!active)cloudToastTimer327=setTimeout(()=>cloudToast327.hidden=true,3500)}
-setInterval(cloudActivity327,250);
+setInterval(()=>{if(!document.hidden)cloudActivity327()},500);

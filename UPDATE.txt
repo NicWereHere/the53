@@ -1,4 +1,4 @@
-3.3.49 — Gameplay Intelligence
-Build 378 / File 179
-Hold-to-view play art, coverage and pursuit refinements, tackle balance, CPU situational decisions and production simulation benchmark.
-No SQL changes. Live gameplay unverified. Benchmark uses simulation engine, not interactive renderer.
+3.3.50 — Performance & Crash Recovery
+Build 379 / File 180
+Season recovery checkpoints, recovery copies, read-only readiness diagnostics and reduced background status polling.
+No SQL changes. Live recovery and browser tests pending.

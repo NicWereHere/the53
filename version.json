@@ -1,7 +1,7 @@
 {
-  "version": "3.3.49",
-  "build": 378,
-  "name": "Gameplay Intelligence",
-  "description": "Hold-to-view play art, coverage and pursuit refinements, tackle balance, CPU situational decisions and production simulation benchmark.",
-  "file": 179
+  "version": "3.3.50",
+  "build": 379,
+  "name": "Performance & Crash Recovery",
+  "description": "Season recovery checkpoints, recovery copies, read-only readiness diagnostics and reduced background status polling.",
+  "file": 180
 }
