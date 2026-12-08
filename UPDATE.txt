@@ -1,2 +1,2 @@
-3.3.39 / Build 368 / File 169
-Run BETA-FOUNDERS.sql after BETA-MANAGEMENT.sql. Founder crest, numbers, collector card and welcome experience. Live testing pending.
+3.3.40 / Build 369 / File 170
+Mobile landscape arena, Wide default, locked modes and beta welcome redesign. Gameplay balance deferred; live browser testing pending. No SQL required.

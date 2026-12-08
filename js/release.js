@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.39", "build": 368, "name": "The Founders Update", "description": "Collector crest, founder numbers, welcome experience and profile rewards.", "file": 169});
+const RELEASE = Object.freeze({"version": "3.3.40", "build": 369, "name": "Mobile Gameplay & Beta Polish", "description": "Landscape arena layout, default Wide camera, locked modes and beta welcome redesign.", "file": 170});
