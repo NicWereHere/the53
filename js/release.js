@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.19", "build": 348, "name": "Front Office Intelligence", "description": "Draft lab concurrency guard, CPU roster evaluation, contract payroll and expanded simulation diagnostics.", "file": 149});
+const RELEASE = Object.freeze({"version": "3.3.20", "build": 349, "name": "Simulation Balance", "description": "Cap-relative simulation reporting, standings-based draft order, budget-aware lab contracts and read-only diagnostics.", "file": 150});
