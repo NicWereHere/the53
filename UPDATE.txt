@@ -1,4 +1,3 @@
-3.3.46 — Automatic Cursor Switching
-Build 375 / File 176
-Native cursor visibility follows controller, keyboard, mouse and touch input.
-No SQL changes.
+3.3.47 — Franchise Bumper Navigation
+Build 376 / File 177
+L1/LB and R1/RB cycle franchise, settings, player profile and compatible report tabs. No SQL changes.

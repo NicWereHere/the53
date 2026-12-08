@@ -595,3 +595,6 @@ body.crimson-bg333{isolation:isolate;background:#10171e!important}body.crimson-b
 
 /* Native cursor follows active input; custom controller cursor remains visible. */
 body.controller346-cursor,body.controller346-cursor *,body.touch346-cursor,body.touch346-cursor *{cursor:none!important}
+
+/* Shoulder prompts use existing edge tabs without adding grid cells. */
+body.pad332 [data-bumper-left]>button:first-child:after,body.pad332 [data-bumper-right]>button:last-child:after{display:inline-block;margin-inline-start:4px;padding:1px 3px;border:1px solid #8de0d5;border-radius:3px;color:#8de0d5;font-size:9px;line-height:1.1;vertical-align:middle;pointer-events:none}body.pad332 [data-bumper-left]>button:first-child:after{content:attr(data-unused)}body.pad332 [data-bumper-left="LB"]>button:first-child:after{content:"LB"}body.pad332 [data-bumper-left="L1"]>button:first-child:after{content:"L1"}body.pad332 [data-bumper-right="RB"]>button:last-child:after{content:"RB"}body.pad332 [data-bumper-right="R1"]>button:last-child:after{content:"R1"}

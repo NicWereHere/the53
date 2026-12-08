@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.46", "build": 375, "name": "Automatic Cursor Switching", "description": "Native cursor visibility follows controller, keyboard, mouse and touch input.", "file": 176});
+const RELEASE = Object.freeze({"version": "3.3.47", "build": 376, "name": "Franchise Bumper Navigation", "description": "Shoulder buttons cycle franchise and compatible menu tabs.", "file": 177});
