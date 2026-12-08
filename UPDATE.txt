@@ -1,3 +1,4 @@
-3.3.48 — Mobile Interface & Controller Overhaul
-Build 377 / File 178
-Compact landscape menus, contextual controller prompts, Options/Menu settings shortcut, touchpad/View timeout. No SQL changes.
+3.3.49 — Gameplay Intelligence
+Build 378 / File 179
+Hold-to-view play art, coverage and pursuit refinements, tackle balance, CPU situational decisions and production simulation benchmark.
+No SQL changes. Live gameplay unverified. Benchmark uses simulation engine, not interactive renderer.

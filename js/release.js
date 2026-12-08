@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.48", "build": 377, "name": "Mobile Interface & Controller Overhaul", "description": "Compact landscape layouts, contextual controller prompts, Settings shortcut and timeout binding.", "file": 178});
+const RELEASE = Object.freeze({"version": "3.3.49", "build": 378, "name": "Gameplay Intelligence", "description": "Hold-to-view play art, coverage and pursuit refinements, tackle balance, CPU situational decisions and production simulation benchmark.", "file": 179});
