@@ -1,7 +1,7 @@
 {
-  "version": "3.3.18",
-  "build": 347,
-  "name": "Player Development & Simulation Lab",
-  "description": "Annual development, scalable draft diagnostics and isolated franchise stress testing.",
-  "file": 148
+  "version": "3.3.19",
+  "build": 348,
+  "name": "Front Office Intelligence",
+  "description": "Draft lab concurrency guard, CPU roster evaluation, contract payroll and expanded simulation diagnostics.",
+  "file": 149
 }

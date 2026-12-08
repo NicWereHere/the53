@@ -1,2 +1,2 @@
-3.3.18 — Player Development & Simulation Lab
-Shared annual development, position age curves, draft tuning and 8–32 team diagnostics. Franchise lab uses simplified games and roster management, not full franchise simulation.
+3.3.19 — Front Office Intelligence
+Draft lab concurrent-run guard; CPU free agency roster scoring and draft aging needs; shared contract payroll, expanded playoff field and repeated simulation runs. Lab remains simplified.
