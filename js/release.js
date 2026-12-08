@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.29", "build": 358, "name": "Game Day Presentation", "description": "Pregame featured players, halftime score report and broadcast styling.", "file": 159});
+const RELEASE = Object.freeze({"version": "3.3.31", "build": 360, "name": "Identity & Optimization \u2014 Phase 1", "description": "Eight team wordmarks, three soundtrack additions and browser frame diagnostics.", "file": 161});
