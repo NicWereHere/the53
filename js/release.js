@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.20", "build": 349, "name": "Simulation Balance", "description": "Cap-relative simulation reporting, standings-based draft order, budget-aware lab contracts and read-only diagnostics.", "file": 150});
+const RELEASE = Object.freeze({"version": "3.3.21", "build": 350, "name": "Dev Mode Layout Hotfix", "description": "Responsive developer dashboard and contained simulation results; simulation engine unchanged.", "file": 151});
