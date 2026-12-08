@@ -1,7 +1,7 @@
 {
-  "version": "3.3.21",
-  "build": 350,
-  "name": "Dev Mode Layout Hotfix",
-  "description": "Responsive developer dashboard and contained simulation results; simulation engine unchanged.",
-  "file": 151
+  "version": "3.3.22",
+  "build": 351,
+  "name": "Cloud Synchronization Overhaul",
+  "description": "Session restoration, safe common-ancestor reconciliation, cloud load guard and diagnostics.",
+  "file": 152
 }

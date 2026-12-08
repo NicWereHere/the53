@@ -7,7 +7,7 @@ function bindMenuDismiss(d){let down=false;const outside=e=>{const r=d.getBoundi
 function menuDialog(title,content){let d=document.querySelector('#menu-dialog');d.className='compact-dialog';d.setAttribute('aria-label',title);d.innerHTML=`<h2>${title}</h2><div class="actions">${content}</div><small class="settings-hint">Use Back to close</small>`;bindMenuDismiss(d);if(!d.open)d.showModal()}
 function comingSoon(){const d=document.querySelector('#menu-dialog');d.className='compact-dialog coming-soon';d.setAttribute('aria-label','Coming soon');d.innerHTML=`<div class="soon-top"><span>THE 53</span><span aria-hidden="true">&#9670;</span></div><div class="soon-scene" aria-hidden="true"><div class="soon-fog"></div><div class="soon-lights"></div></div><h2>COMING SOON</h2><strong class="soon-tag">GREATNESS TAKES TIME.</strong><p>We're building something worth the wait.</p><div class="soon-status"><i></i> IN DEVELOPMENT</div><strong class="soon-motto">IT TAKES 53.</strong><small class="settings-hint">Tap outside to return</small>`;bindMenuDismiss(d);if(!d.open)d.showModal()}
 
-function openSaved(tab){try{let v=slots()[0];if(!v)throw 0;s=v;view(tab)}catch(e){comingSoon()}}
+async function openSaved(tab){if(!await cloudBeforeLoad())return;try{let v=slots()[0];if(!v)throw 0;s=v;view(tab)}catch(e){comingSoon()}}
 let displayPrefs={motion:true,particles:true};try{displayPrefs={...displayPrefs,...JSON.parse(localStorage.getItem('the53-display')||'{}')}}catch(e){}
 function applyDisplay(){document.body.classList.toggle('no-menu-motion',!displayPrefs.motion);document.body.classList.toggle('no-atmosphere',!displayPrefs.particles)}
 function setDisplay(k,v){displayPrefs[k]=v;try{localStorage.setItem('the53-display',JSON.stringify(displayPrefs))}catch(e){}applyDisplay()}
