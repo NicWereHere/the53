@@ -1,1 +1,2 @@
-RC7 Preview 2: database initialization retry and write probe. No gameplay or financial changes.
+3.5.0 RC7 Preview 3 — Startup Performance
+Yield during cloud save comparisons, defer storage initialization until first paint, and stagger background video startup.

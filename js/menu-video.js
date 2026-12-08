@@ -1,8 +1,8 @@
 (()=>{
  const reduced=matchMedia('(prefers-reduced-motion: reduce)'), layer=document.createElement('div'), v=document.createElement('video');
  layer.id='crimson-background333';layer.setAttribute('aria-hidden','true');v.muted=true;v.defaultMuted=true;v.loop=true;v.playsInline=true;v.preload='none';layer.append(v);document.body.prepend(layer);
- let generation=0, pending=false, frame=null, timer=null, suspended=false, ready=false;
- function allowed(){return !suspended&&!document.hidden&&!reduced.matches&&!document.body.classList.contains('quality-low')&&!document.body.classList.contains('no-menu-motion')&&!document.body.classList.contains('intro-active')&&!document.querySelector('#app .ix-arena,#app .live-panel')}
+ let startupReady=false;setTimeout(()=>{startupReady=true;sync()},2500);let generation=0, pending=false, frame=null, timer=null, suspended=false, ready=false;
+ function allowed(){return startupReady&&!suspended&&!document.hidden&&!reduced.matches&&!document.body.classList.contains('quality-low')&&!document.body.classList.contains('no-menu-motion')&&!document.body.classList.contains('intro-active')&&!document.querySelector('#app .ix-arena,#app .live-panel')}
  function hide(){generation++;ready=false;layer.classList.remove('playing');if(frame!==null&&v.cancelVideoFrameCallback)v.cancelVideoFrameCallback(frame);frame=null;clearTimeout(timer);timer=null;}
  function reveal(){if(ready||frame!==null||timer!==null||!allowed()||v.paused||v.readyState<2)return;const token=generation;
  const finish=()=>{frame=null;timer=null;if(token!==generation||!allowed()||v.paused||v.readyState<2)return;ready=true;layer.classList.add('playing')};

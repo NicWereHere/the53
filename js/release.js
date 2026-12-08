@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc7-preview2", "build": 421, "file": 222, "name": "Emergency Storage Recovery", "description": "Retry database initialization and verify write access before enabling franchise mode."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc7-preview3", "build": 422, "file": 223, "name": "Startup Performance", "description": "Yield during cloud save comparisons, defer storage initialization until first paint, and stagger background video startup."});
