@@ -1,3 +1,4 @@
-3.3.43 — Controller Navigation Update
-Build 372 · File 173
-Live gold play focus, first-play selection and optional free controller cursor.
+3.3.44 — Movement & Controller Polish
+Build 373 / File 174
+Automatic running, QB movement, return distance, touch joystick and cursor refinements.
+No SQL changes.

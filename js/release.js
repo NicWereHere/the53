@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.43", "build": 372, "name": "Controller Navigation Update", "description": "Live gold play focus, first-play selection and optional free controller cursor.", "file": 173});
+const RELEASE = Object.freeze({"version": "3.3.44", "build": 373, "name": "Movement & Controller Polish", "description": "Automatic running, QB movement, return distance, touch joystick and cursor refinements.", "file": 174});
