@@ -1,3 +1,3 @@
-3.3.47 — Franchise Bumper Navigation
-Build 376 / File 177
-L1/LB and R1/RB cycle franchise, settings, player profile and compatible report tabs. No SQL changes.
+3.3.48 — Mobile Interface & Controller Overhaul
+Build 377 / File 178
+Compact landscape menus, contextual controller prompts, Options/Menu settings shortcut, touchpad/View timeout. No SQL changes.

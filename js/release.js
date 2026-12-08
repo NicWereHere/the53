@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.47", "build": 376, "name": "Franchise Bumper Navigation", "description": "Shoulder buttons cycle franchise and compatible menu tabs.", "file": 177});
+const RELEASE = Object.freeze({"version": "3.3.48", "build": 377, "name": "Mobile Interface & Controller Overhaul", "description": "Compact landscape layouts, contextual controller prompts, Settings shortcut and timeout binding.", "file": 178});
