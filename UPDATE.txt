@@ -1,2 +1,3 @@
-3.3.27 | Build 356 | File 157
-Batched draft picks, bounded offseason progression, recovery checkpoint, loading overlay and cloud activity notification.
+3.3.28 — Roster Management Hotfix
+Build 357 · File 158
+Post-draft roster compliance and release controls; simulation pauses for user roster review.
