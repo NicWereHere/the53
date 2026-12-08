@@ -1,3 +1,3 @@
-3.3.31 / Build 360 / File 161
-Eight wordmarks in standalone team-name displays; three soundtrack additions; basic frame timing lab.
-Existing password reset retained. Live browser testing, full simulation optimization, graphics settings and security audit pending.
+3.3.32 / Build 361 / File 162
+Beta Preparation — Phase 1
+Font requires network; local fallback. Feedback export only. Graphics presets reduce CSS effects. Account/security and full beta testing pending.
