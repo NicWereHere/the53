@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.22", "build": 351, "name": "Cloud Synchronization Overhaul", "description": "Session restoration, safe common-ancestor reconciliation, cloud load guard and diagnostics.", "file": 152});
+const RELEASE = Object.freeze({"version": "3.3.23", "build": 352, "name": "App Icon & Cloud Diagnostics", "description": "New transparent 53 app icons and dedicated developer cloud diagnostics screen.", "file": 153});

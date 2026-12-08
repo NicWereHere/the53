@@ -1,3 +1,6 @@
+3.3.23 / Build 352 / File 153 — App Icon & Cloud Diagnostics
+Replaced app icons and favicon; added dedicated Dev Mode diagnostics. No cloud reconciliation changes.
+
 3.3.22 — Cloud Synchronization Overhaul
 Build 351 / File 152
 Session restoration, safe common-ancestor reconciliation, cloud load guard and diagnostics.
