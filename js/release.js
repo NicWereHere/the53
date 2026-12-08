@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.23", "build": 352, "name": "App Icon & Cloud Diagnostics", "description": "New transparent 53 app icons and dedicated developer cloud diagnostics screen.", "file": 153});
+const RELEASE = Object.freeze({"version": "3.3.24", "build": 353, "name": "Cloud Reliability Update", "description": "Cloud revision reconciliation, request diagnostics and Diamond Wrist soundtrack.", "file": 154});
