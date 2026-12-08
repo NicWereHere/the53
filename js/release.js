@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.40", "build": 369, "name": "Mobile Gameplay & Beta Polish", "description": "Landscape arena layout, default Wide camera, locked modes and beta welcome redesign.", "file": 170});
+const RELEASE = Object.freeze({"version": "3.3.41", "build": 370, "name": "Controls & Passing Polish", "description": "Controls reference, adaptive receiver icons and pressure/distance passing accuracy.", "file": 171});
