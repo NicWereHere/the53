@@ -1,4 +1,2 @@
-3.3.51 — Franchise Integrity & Beta Readiness
-Build 380 / File 181
-Stage-aware readiness diagnostics, shared cap projections and explicit CPU-only repaired copies.
-No SQL changes. Full offseason and cloud security testing pending.
+3.4.0 / Build 381 / File 182
+Financial foundation phase: cap-relative market prices, pure contract schedule, rookie scale, ledger and release helpers. Existing contracts unchanged. Starting roster generation, transaction integration and full simulation tests remain pending.
