@@ -1,15 +1,2 @@
-3.3.26 / Build 355 / File 156 — Cloud Storage Optimization
-Lossless gzip per franchise in existing cloud JSON array. Update all devices before syncing; older builds cannot read compressed saves. Local backups unchanged.
-
-3.3.25 / Build 354 / File 155 — Cloud Upload Hotfix
-120-second uploads, request timings, payload size and interrupted upload verification.
-
-3.3.24 / Build 353 / File 154 — Cloud Reliability Update
-Read before cloud writes, reconcile changed revisions, bounded requests and detailed diagnostics. Added Diamond Wrist.
-
-3.3.23 / Build 352 / File 153 — App Icon & Cloud Diagnostics
-Replaced app icons and favicon; added dedicated Dev Mode diagnostics. No cloud reconciliation changes.
-
-3.3.22 — Cloud Synchronization Overhaul
-Build 351 / File 152
-Session restoration, safe common-ancestor reconciliation, cloud load guard and diagnostics.
+3.3.27 | Build 356 | File 157
+Batched draft picks, bounded offseason progression, recovery checkpoint, loading overlay and cloud activity notification.
