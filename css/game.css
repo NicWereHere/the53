@@ -564,3 +564,8 @@ body.crimson-bg333{isolation:isolate;background:#10171e!important}body.crimson-b
 #app .ix-arena .ix-book.confirmed342{border:2px solid #f4d650;}
 #ix-snap-prompt[role=button]{pointer-events:auto;cursor:pointer;}
 .pad332 #ix-snap-prompt:focus{outline:2px solid #8de0d5;outline-offset:5px;border-radius:4px;background:#10171ed9;}
+
+/* 343 controller cursor and live play focus */
+#app .ix-arena .ix-book .ix-card.chosen{border-color:inherit!important;outline:none;box-shadow:none}
+#app .ix-arena .ix-book .ix-card:focus,#app .ix-arena .ix-book .ix-card:hover{border-color:#f4d650!important;outline:2px solid #f4d650;outline-offset:-3px;box-shadow:0 0 8px #f4d65088}
+#cursor343{position:fixed;z-index:2147483647;pointer-events:none;transform:translate(-50%,-50%);border:2px solid currentColor;border-radius:50%;background:#10171e55;box-shadow:0 0 9px currentColor;display:grid;place-items:center}#cursor343[hidden]{display:none!important}#cursor343:after{content:'';width:5px;height:5px;background:currentColor;border-radius:50%}.cursor343-hover{outline:2px solid #8de0d5!important;outline-offset:-2px}

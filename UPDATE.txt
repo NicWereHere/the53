@@ -1,3 +1,3 @@
-3.3.42 — Navigation & Gameplay Polish
-Build 371 · File 172
-Windowed browser layout, controller focus, selected play borders and dedicated keyboard dive.
+3.3.43 — Controller Navigation Update
+Build 372 · File 173
+Live gold play focus, first-play selection and optional free controller cursor.

@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.42", "build": 371, "name": "Navigation & Gameplay Polish", "description": "Windowed browser layout, controller focus, selected play borders and dedicated keyboard dive.", "file": 172});
+const RELEASE = Object.freeze({"version": "3.3.43", "build": 372, "name": "Controller Navigation Update", "description": "Live gold play focus, first-play selection and optional free controller cursor.", "file": 173});
