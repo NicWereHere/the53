@@ -1,2 +1,2 @@
-3.4.0 / Build 381 / File 182
-Financial foundation phase: cap-relative market prices, pure contract schedule, rookie scale, ledger and release helpers. Existing contracts unchanged. Starting roster generation, transaction integration and full simulation tests remain pending.
+3.4.16 — Resumable Financial Stress Testing
+Verified checkpoint resume and recorded two seeded offseason results.

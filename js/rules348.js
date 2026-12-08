@@ -1,0 +1,16 @@
+/* Advanced retention and deferred release accounting. */
+const Rules348=(()=>{
+ function june(c,y){let r=c.years.find(r=>r.year===y);if(!r)throw Error('No active contract');let future=c.years.filter(r=>r.year>y);return {hold:r.base+r.bonus,current:r.bonus+r.guaranteed,next:future.reduce((n,r)=>n+r.bonus+r.guaranteed,0)};}
+ function eligible(p){let d=p.draft308||p.draftHistory341;return d?.round===1;}
+ return {june,eligible};})();
+if(typeof module!=='undefined')module.exports=Rules348;
+else {
+ const oldOption348=optionEligible310;optionEligible310=function(p,y){return Rules348.eligible(p)&&oldOption348(p,y);};
+ const oldCPU348=cpuContracts303;cpuContracts303=function(){if(!s.offseason.cpuDone303){let y=contractYear305();for(let t of s.teams.filter(t=>t!==s.teams[s.user])){if(t.tagYear303===y||plan344(t).window==='Rebuild')continue;let rows=s.offseason.expiring303.filter(x=>x.team===t.id).map(x=>({x,p:t.roster.find(p=>p.id===x.id)})).filter(z=>z.p&&z.p.ovr>=85&&CPUFinance344.retention(z.p,t)>=75).sort((a,b)=>b.p.ovr-a.p.ovr);for(let {x,p} of rows){let a=quote347(p,'exclusive');if(a>market303(p)*1.25e6)continue;let term=p.age>=31?1:p.age<=27?4:2,g=p.ovr>=90?.6:.35,m=market303(p)*1.12,b=m*term*g*.5;if(score303(p,t,m,g,term,b).score>=1.05&&legal344(t,p,contract303(y,m,term,g,b)))continue;if(legal344(t,p,contract303(y,a/1e6,1,1,0))&&apply347(t,p,x,'exclusive'))break;}}}return oldCPU348();};
+ function juneRelease348(i){let t=s.teams[s.user],p=t.roster[i],y=contractYear305(),o=s.offseason;if(o?.stage!==1||!p?.contract)return;let list=o.june348??=[];if(list.filter(x=>x.team===t.id).length>=2)return alert('Two June 1 designations already used.');let a;try{a=Rules348.june(p.contract,y);}catch(e){return alert(e.message);}if(s.cap&&(ContractEngine.payroll(t,y+1)-ContractEngine.hit(p.contract,y+1)+a.next>cap305(t,y+1)))return alert('Future cap would be exceeded.');if(!confirm('Designate '+p.name+' for June 1 release? Current hold '+contractMoney(a.hold)+'; after June 1 '+contractMoney(a.current)+'; next year '+contractMoney(a.next)))return;t.deadCap??={};t.deadCap[y]=(t.deadCap[y]||0)+a.hold;t.deadCap[y+1]=(t.deadCap[y+1]||0)+a.next;list.push({team:t.id,player:p.id,year:y,...a,applied:false});t.roster.splice(i,1);o.expiring303=o.expiring303.filter(x=>x.id!==p.id||x.team!==t.id);p.contract=null;p.lastTeam303=t.id;(s.freeAgents303??=[]).push(p);save();view('home');}
+ function settleJune348(){let o=s.offseason;if(!o||o.stage<4)return;for(let a of o.june348||[]){if(a.applied)continue;let t=s.teams.find(t=>t.id===a.team);if(!t)continue;t.deadCap[a.year]+=a.current-a.hold;a.applied=true;} }
+ const oldPost348=startPost311;startPost311=function(){let r=oldPost348();if(s.offseason?.stage===4){settleJune348();save();view('home');}return r;};
+ const oldScreen348=screenPost311;screenPost311=function(c,t){settleJune348();return oldScreen348(c,t);};
+ const oldAuto348=postAuto311;postAuto311=function(t,cut=false){settleJune348();return oldAuto348(t,cut);};
+ const oldProfile348=contractProfile;contractProfile=function(p){let h=oldProfile348(p);if(s.offseason?.stage===1&&p.contract?.years.some(r=>r.year===contractYear305()))h+=btn('DESIGNATE POST-JUNE 1 RELEASE',`juneRelease348(${s.teams[s.user].roster.indexOf(p)})`);return h;};
+}
