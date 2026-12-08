@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.32", "build": 361, "name": "Beta Preparation \u2014 Phase 1", "description": "Chakra Petch styling, outlined team names, graphics presets and local beta feedback exports.", "file": 162});
+const RELEASE = Object.freeze({"version": "3.3.33", "build": 362, "name": "Crimson Ice Animated Background", "description": "Persistent animated menu background, static low graphics fallback, muted playback and gameplay exclusion.", "file": 163});
