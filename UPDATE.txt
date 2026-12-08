@@ -1,2 +1,1 @@
-3.5.0 RC7 Preview 3 — Startup Performance
-Yield during cloud save comparisons, defer storage initialization until first paint, and stagger background video startup.
+3.5.0-rc7-preview4 — Restore account identity without automatic startup cloud transfers. Open verified local franchises without requiring cloud confirmation. Use Sync Profile to initiate cloud synchronization.
