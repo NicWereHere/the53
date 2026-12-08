@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.25", "build": 354, "name": "Cloud Upload Hotfix", "description": "Longer upload timeout, request timing, payload size and interrupted upload verification.", "file": 155});
+const RELEASE = Object.freeze({"version": "3.3.26", "build": 355, "name": "Cloud Storage Optimization", "description": "Lossless per-franchise gzip compression, legacy save reads and payload diagnostics.", "file": 156});

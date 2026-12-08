@@ -1,3 +1,6 @@
+3.3.26 / Build 355 / File 156 — Cloud Storage Optimization
+Lossless gzip per franchise in existing cloud JSON array. Update all devices before syncing; older builds cannot read compressed saves. Local backups unchanged.
+
 3.3.25 / Build 354 / File 155 — Cloud Upload Hotfix
 120-second uploads, request timings, payload size and interrupted upload verification.
 
