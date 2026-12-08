@@ -1,4 +1,4 @@
-3.3.45 — Mobile Controls & Layout Hotfix
-Build 374 / File 175
-Touch joystick input and compact landscape home menu fixes.
+3.3.46 — Automatic Cursor Switching
+Build 375 / File 176
+Native cursor visibility follows controller, keyboard, mouse and touch input.
 No SQL changes.

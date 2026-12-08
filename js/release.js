@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.45", "build": 374, "name": "Mobile Controls & Layout Hotfix", "description": "Touch joystick input and compact landscape home menu fixes.", "file": 175});
+const RELEASE = Object.freeze({"version": "3.3.46", "build": 375, "name": "Automatic Cursor Switching", "description": "Native cursor visibility follows controller, keyboard, mouse and touch input.", "file": 176});
