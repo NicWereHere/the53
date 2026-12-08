@@ -1,7 +1,7 @@
 {
-  "version": "3.3.37",
-  "build": 366,
-  "name": "Beta Experience",
-  "description": "Feedback polish, tracking, admin filters and notes, founder awards and practice game.",
-  "file": 167
+  "version": "3.3.38",
+  "build": 367,
+  "name": "Beta Management Hotfix",
+  "description": "Admin Founding Players tab, secure badge awards and account profile badge.",
+  "file": 168
 }
