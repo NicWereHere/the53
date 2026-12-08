@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.50", "build": 379, "name": "Performance & Crash Recovery", "description": "Season recovery checkpoints, recovery copies, read-only readiness diagnostics and reduced background status polling.", "file": 180});
+const RELEASE = Object.freeze({"version": "3.3.51", "build": 380, "name": "Franchise Integrity & Beta Readiness", "description": "Stage-aware readiness diagnostics, shared cap projections and explicit CPU-only repaired copies.", "file": 181});

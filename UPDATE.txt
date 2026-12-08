@@ -1,4 +1,4 @@
-3.3.50 — Performance & Crash Recovery
-Build 379 / File 180
-Season recovery checkpoints, recovery copies, read-only readiness diagnostics and reduced background status polling.
-No SQL changes. Live recovery and browser tests pending.
+3.3.51 — Franchise Integrity & Beta Readiness
+Build 380 / File 181
+Stage-aware readiness diagnostics, shared cap projections and explicit CPU-only repaired copies.
+No SQL changes. Full offseason and cloud security testing pending.
