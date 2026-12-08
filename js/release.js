@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.41", "build": 370, "name": "Controls & Passing Polish", "description": "Controls reference, adaptive receiver icons and pressure/distance passing accuracy.", "file": 171});
+const RELEASE = Object.freeze({"version": "3.3.42", "build": 371, "name": "Navigation & Gameplay Polish", "description": "Windowed browser layout, controller focus, selected play borders and dedicated keyboard dive.", "file": 172});

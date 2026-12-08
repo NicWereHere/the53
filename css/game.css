@@ -552,3 +552,15 @@ body.crimson-bg333{isolation:isolate;background:#10171e!important}body.crimson-b
 }
 @media(prefers-reduced-motion:reduce){.beta-alert340,.denied340 .lock340{animation:none}}
 .controls341-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}.controls341-grid section{display:grid;gap:4px;padding:10px;background:#18232c;border:1px solid #36444d;border-radius:6px}.controls341-grid small{color:#d9dde2}.controls341-grid b{color:#8de0d5}
+
+/* 342: keep franchise actions reachable in windowed browsers */
+#app>.team-heading~#content{overflow-y:auto!important;min-height:0;scroll-padding-bottom:20px;padding-bottom:max(12px,env(safe-area-inset-bottom));}
+#app #content .hq89{height:auto;min-height:100%;align-items:stretch;}
+#app #content .hq-main89{overflow:visible;min-height:min-content;justify-content:flex-start;}
+#app #content .hq-actions89{flex-shrink:0;}
+@media(max-height:800px) and (pointer:fine){#app .hq-main89 .hq-team89 img{max-height:20dvh;width:auto;max-width:100%;}#app .hq-main89{gap:5px;padding:8px;}#app .hq-actions89{margin:5px 0;}#app .gd-art{height:clamp(65px,18dvh,140px);}}
+#app .ix-arena .ix-book .ix-card.chosen{border-color:#f4d650!important;outline:2px solid #f4d650;outline-offset:-3px;box-shadow:0 0 8px #f4d65088;}
+#app .ix-arena .ix-book .ix-card:focus-visible{outline:3px solid #8de0d5;outline-offset:1px;}
+#app .ix-arena .ix-book.confirmed342{border:2px solid #f4d650;}
+#ix-snap-prompt[role=button]{pointer-events:auto;cursor:pointer;}
+.pad332 #ix-snap-prompt:focus{outline:2px solid #8de0d5;outline-offset:5px;border-radius:4px;background:#10171ed9;}

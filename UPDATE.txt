@@ -1,3 +1,3 @@
-3.3.41 — Controls & Passing Polish
-Build 370 · File 171
-Controls menu, adaptive receiver prompts, keyboard and touch receiver selection, pressure/distance passing accuracy.
+3.3.42 — Navigation & Gameplay Polish
+Build 371 · File 172
+Windowed browser layout, controller focus, selected play borders and dedicated keyboard dive.
