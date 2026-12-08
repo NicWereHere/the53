@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.3.44", "build": 373, "name": "Movement & Controller Polish", "description": "Automatic running, QB movement, return distance, touch joystick and cursor refinements.", "file": 174});
+const RELEASE = Object.freeze({"version": "3.3.45", "build": 374, "name": "Mobile Controls & Layout Hotfix", "description": "Touch joystick input and compact landscape home menu fixes.", "file": 175});

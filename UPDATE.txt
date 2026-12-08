@@ -1,4 +1,4 @@
-3.3.44 — Movement & Controller Polish
-Build 373 / File 174
-Automatic running, QB movement, return distance, touch joystick and cursor refinements.
+3.3.45 — Mobile Controls & Layout Hotfix
+Build 374 / File 175
+Touch joystick input and compact landscape home menu fixes.
 No SQL changes.
