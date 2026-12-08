@@ -1,2 +1,2 @@
-3.3.35 / Build 364 / File 165
-Beta feedback and administrator review require BETA-SETUP.sql. Guided tutorial added. No save schema changes. Existing developer hold remains local and is not an admin authorization mechanism. Live backend testing pending.
+3.3.36 / Build 365 / File 166
+Background resume hotfix: poster fallback, fresh video frames, fade-in, stale callback invalidation. Live Safari testing pending. No save or database changes.

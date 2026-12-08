@@ -527,3 +527,6 @@ body.crimson-bg333{isolation:isolate;background:#10171e!important}body.crimson-b
 #app .legacy314 .legacy89-card:active:not(:disabled) .legacy-art314{transform:scale(.96)}
 @media(max-width:700px){#app .legacy314 .legacy-art314{height:120px}}
 @media(prefers-reduced-motion:reduce){#app .legacy314 .legacy-art314{transition:none;transform:none!important}}
+
+/* 3.3.36: poster remains underneath video; hide immediately, fade in only after decoded frames. */
+#crimson-background333 video{transition:none;opacity:0}#crimson-background333.playing video{opacity:1;transition:opacity .24s ease-in}

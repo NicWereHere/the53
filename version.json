@@ -1,7 +1,7 @@
 {
-  "version": "3.3.35",
-  "build": 364,
-  "name": "Beta Infrastructure",
-  "description": "Private feedback submission and administrator review with database setup; guided tutorial.",
-  "file": 165
+  "version": "3.3.36",
+  "build": 365,
+  "name": "Background Stability Hotfix",
+  "description": "Keep poster visible during video resume and reveal after fresh decoded frames.",
+  "file": 166
 }
