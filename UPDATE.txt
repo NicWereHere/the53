@@ -1,2 +1,2 @@
-Preview 6.0 / build 452
-Welcome screen and Help Center. Interactive tutorials are not yet implemented.
+Preview 6.0.2 / build 454
+Actual menu video still and glowing startup text.
