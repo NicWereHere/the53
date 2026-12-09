@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview2", "build": 431, "file": 232, "name": "Single-Screen Update", "description": "Fixed viewport shell, internal scrolling and gameplay gesture containment."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview2.1", "build": 432, "file": 233, "name": "Adaptive Layout & Responsiveness", "description": "Compact exhibition layouts and deferred controller tab rendering."});

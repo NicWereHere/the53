@@ -1,2 +1,2 @@
-3.5.0 RC9 Preview 2 — Build 431 / File 232
-Fixed outer viewport and gameplay scroll containment. Internal scrolling retained where needed. Safari device testing required.
+3.5.0 RC9 Preview 2.1 | Build 432 | File 233
+Adaptive exhibition layouts and deferred controller navigation.
