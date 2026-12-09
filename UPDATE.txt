@@ -1,1 +1,1 @@
-Full-screen sync feedback, live stages, elapsed time and 25 shuffled franchise tips.
+Preview 8: explicit offline core and soundtrack downloads via Settings > Storage; standalone manual updates, clean launch parameters, static standalone background, storage close recovery. Cloud engine unchanged. Offline and iOS device testing pending.

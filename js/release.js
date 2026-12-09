@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc7-preview7", "build": 426, "file": 227, "name": "Cloud Sync Experience", "description": "Full-screen sync feedback, live stages, elapsed time and 25 shuffled franchise tips."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc7-preview8", "build": 427, "file": 228, "name": "Home Screen & Offline Access", "description": "Explicit offline downloads, standalone launch safeguards and storage recovery diagnostics."});

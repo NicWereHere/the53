@@ -1,7 +1,7 @@
 {
   "name": "The 53",
   "short_name": "The 53",
-  "start_url": "./",
+  "start_url": "./?skipIntro=1",
   "scope": "./",
   "display": "standalone",
   "background_color": "#17191E",
@@ -19,5 +19,6 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "id": "./"
 }
