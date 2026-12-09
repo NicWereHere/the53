@@ -1,2 +1,2 @@
-RC9 Preview 2.3 | Build 434 | File 235
-Exhibition fallback scrolling, compact legacy and soft cursor.
+RC9 Preview 3 | Build 435 | File 236
+Controller lifecycle notifications, softer cursor, deferred tabs, performance presets and portrait loading.

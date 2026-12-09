@@ -1,0 +1,11 @@
+/* Presentation preferences and controller lifecycle feedback. */
+(()=>{
+let preset='Balanced';try{preset=localStorage.getItem('the53-performance435')||preset}catch{};if(!['Performance','Balanced','Quality'].includes(preset))preset='Balanced';
+function apply(){for(const p of ['Performance','Balanced','Quality'])document.body.classList.toggle('perf435-'+p.toLowerCase(),preset===p)}
+window.performancePanel435=()=>`<label>Performance preset <select onchange="setPerformance435(this.value)">${['Performance','Balanced','Quality'].map(p=>`<option ${p===preset?'selected':''}>${p}</option>`).join('')}</select></label>`;
+window.setPerformance435=p=>{if(!['Performance','Balanced','Quality'].includes(p))return;preset=p;try{localStorage.setItem('the53-performance435',p)}catch{}apply()};apply();
+let toast,timer,lastHover=0;window.controllerHover435=()=>{if(performance.now()-lastHover>100){lastHover=performance.now();uiSound('hover')}};
+window.controllerNotice435=(connected,name)=>{clearTimeout(timer);toast?.remove();toast=document.createElement('aside');toast.className='controller-toast435 '+(connected?'connected':'disconnected');toast.setAttribute('role','status');const title=document.createElement('strong');title.textContent='CONTROLLER '+(connected?'CONNECTED':'DISCONNECTED');const detail=document.createElement('span');detail.textContent=name||'Wireless controller';const hint=document.createElement('small');hint.textContent=connected?'Controller input enabled':'Keyboard and touch input available';toast.append(title,detail,hint);document.body.append(toast);uiSound(connected?'confirm':'back');timer=setTimeout(()=>{toast?.remove();toast=null},4000)};
+// Defer offscreen portraits without delaying above-the-fold logos or gameplay artwork.
+const app=document.getElementById('app');function images(node){if(node.nodeType!==1)return;const list=node.matches('img')?[node]:node.querySelectorAll('img');for(const img of list){if(/portrait|headshot|player-face/i.test(img.className+' '+img.getAttribute('src'))&&!img.closest('.ix-arena')){img.loading='lazy';img.decoding='async'}}}new MutationObserver(rs=>{for(const r of rs)for(const n of r.addedNodes)images(n)}).observe(app,{childList:true,subtree:true});
+})();

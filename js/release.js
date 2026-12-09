@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview2.3", "build": 434, "file": 235, "name": "Emergency Layout Fix", "description": "Accessible exhibition and legacy layouts, fallback scrolling and soft controller cursor."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview3", "build": 435, "file": 236, "name": "Performance & Controller Feedback", "description": "Controller lifecycle notifications, softer cursor, deferred tabs, performance presets and portrait loading."});
