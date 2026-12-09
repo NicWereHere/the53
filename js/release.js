@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.0", "build": 452, "file": 253, "name": "The Rookie Experience", "description": "First-launch welcome and Help Center; tutorial drills planned."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.0.1", "build": 453, "file": 254, "name": "Startup and Exit", "description": "New startup artwork, low graphics menu and safe exit."});
