@@ -11,4 +11,4 @@ const training459=(()=>{
  function exit(){if(!confirm('Leave this practice lesson?'))return;menu();rookie452.open();}
  function mount(arena,retry){reset=retry;bar=document.createElement('div');bar.className='training459';bar.innerHTML=`<div><small>TRAINING CAMP · ${defs[id][0]}</small><strong></strong><span>${defs[id][1]}</span></div><button data-retry>RETRY</button><button data-exit>EXIT</button>`;arena.prepend(bar);bar.querySelector('strong').textContent=status();bar.querySelector('[data-retry]').onclick=()=>{if(!arena.querySelector('dialog[open],.kick458'))reset()};bar.querySelector('[data-exit]').onclick=exit;}
  interactiveEx(null,{id,task,event,mount,exit},{...exhibition,away:0,home:5,control:0,minutes:5,injuries:false});}
- return {panel,start};})();window.training459=training459;
+ return {panel,start,count:()=>Object.keys(defs).filter(id=>saved[id]).length};})();window.training459=training459;

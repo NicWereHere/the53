@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.2", "build": 459, "file": 260, "name": "Training Camp", "description": "Five isolated interactive practice lessons with local completion tracking."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.3", "build": 460, "file": 261, "name": "Franchise Academy", "description": "Eight isolated practice scenarios, Training Center, rookie tips and dive input fix."});

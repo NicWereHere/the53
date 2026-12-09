@@ -1,2 +1,3 @@
-Preview 6.2 / Build 459 / File 260
-Five isolated interactive practice lessons with local completion tracking.
+Preview 6.3 / Build 460 / File 261
+Eight isolated practice scenarios, Training Center, rookie tips and dive input fix.
+Academy uses guided scenarios, not the live franchise engine.
