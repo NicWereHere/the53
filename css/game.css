@@ -765,3 +765,5 @@ body.main-menu.quality-low .game-menu,body.main-menu.perf435-performance .game-m
 #start433 button:hover,#start433 button:focus-visible{border:0;box-shadow:none;color:#fff;transform:scale(1.035);outline:none;text-shadow:0 0 10px #8affdf,0 0 24px #8affdf}
 #start433 .start-hint454{color:#c0d7d6;font-size:clamp(9px,1vw,13px);letter-spacing:.15em;text-shadow:0 0 7px #8cebd466}
 @keyframes start454pulse{50%{opacity:.65}}@media(prefers-reduced-motion:reduce){#start433 button{animation:none;transition:none}}
+
+.kick455{padding:12px;max-height:90dvh;overflow:auto;background:#14212b!important;border-color:#9af5df!important}.kick455 svg{display:block;width:100%;max-height:24dvh}.kick455 p{margin:6px 0;font-size:13px}.kick455-aim{display:flex;align-items:center;justify-content:center;gap:8px}.kick455 .ix-kick-track330{background:#a33248;margin:12px 0}.kick455 .ix-kick-track330 i{background:#9af5df}.kick455 [data-set]{background:#24665d;color:white}

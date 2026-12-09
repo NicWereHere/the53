@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.0.2", "build": 454, "file": 255, "name": "Startup Visual Refinement", "description": "Actual menu animation still and glowing transparent startup text."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.1", "build": 455, "file": 256, "name": "Special Teams: Placekicking", "description": "Skill-based field goals and extra points with aim, crosswind and timing."});

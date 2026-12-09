@@ -1,2 +1,2 @@
-Preview 6.0.2 / build 454
-Actual menu video still and glowing startup text.
+Preview 6.1 / Build 455 / File 256
+Field goals and extra points: aim, crosswind, power and accuracy. Existing punt and kickoff mechanics retained.
