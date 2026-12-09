@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc8",
-  "build": 429,
-  "file": 230,
-  "name": "Franchise Headquarters",
-  "description": "Financial HQ, coaching headquarters, season recap and landscape layout fixes."
+  "version": "3.5.0-rc9-preview1",
+  "build": 430,
+  "file": 231,
+  "name": "The Polish Update",
+  "description": "Presentation polish preview: interactions, transitions, loading feedback and notification history."
 }
