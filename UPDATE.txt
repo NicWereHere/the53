@@ -1,1 +1,1 @@
-Preview 8: explicit offline core and soundtrack downloads via Settings > Storage; standalone manual updates, clean launch parameters, static standalone background, storage close recovery. Cloud engine unchanged. Offline and iOS device testing pending.
+Preview 9: league management presentation. Existing cloud, storage, financial and gameplay code preserved. Transaction history and expanded historical stats remain pending.

@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc7-preview8", "build": 427, "file": 228, "name": "Home Screen & Offline Access", "description": "Explicit offline downloads, standalone launch safeguards and storage recovery diagnostics."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc7-preview9", "build": 428, "file": 229, "name": "League Management", "description": "Schedule matchup layout, standings, season leaders, medical and roster improvements, and league results wire."});
