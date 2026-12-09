@@ -1,2 +1,2 @@
-Preview 6.1.3 / Build 458 / File 259
-Animated kick flight replays and return control improvements.
+Preview 6.2 / Build 459 / File 260
+Five isolated interactive practice lessons with local completion tracking.
