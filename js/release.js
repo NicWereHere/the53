@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview5.4", "build": 449, "file": 250, "name": "53SN Championship Celebration", "description": "Gridiron Bowl winner, Legacy Trophy and playoff journey."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview5.5", "build": 450, "file": 251, "name": "53SN Broadcast Integration Fix", "description": "Explicit lineup navigation and halftime transition fixes."});
