@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc9-preview3.1",
-  "build": 436,
-  "file": 237,
-  "name": "Controller Polish",
-  "description": "Controller-only automatic selection, Settings cursor and activation, connection indicator and shorter deferred tab delay."
+  "version": "3.5.0-rc9-preview3.2",
+  "build": 437,
+  "file": 238,
+  "name": "Weekly Hub Performance",
+  "description": "Player-only offer checks avoid draft rankings and full franchise clones; remove redundant Weekly Hub rendering; developer tab timings."
 }
