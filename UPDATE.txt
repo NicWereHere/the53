@@ -1,2 +1,2 @@
-RC9 Preview 3.2 | Build 437 | File 238
-Player-only offer checks avoid draft rankings and full franchise clones; remove redundant Weekly Hub rendering; developer tab timings.
+RC9 Preview 3.3 | Build 438 | File 239
+Bounded artwork cache, idle team artwork preloading, first/repeat tab timings, paint-first cancellable controller navigation.

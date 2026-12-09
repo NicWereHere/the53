@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview3.2", "build": 437, "file": 238, "name": "Weekly Hub Performance", "description": "Player-only offer checks avoid draft rankings and full franchise clones; remove redundant Weekly Hub rendering; developer tab timings."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview3.3", "build": 438, "file": 239, "name": "Intelligent Menu Loading", "description": "Bounded artwork cache, idle team artwork preloading, first/repeat tab timings, paint-first cancellable controller navigation."});
