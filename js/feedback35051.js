@@ -19,9 +19,9 @@
   if(active.has(key))return;active.add(key);
   const b=clicked||document.activeElement,button=b?.tagName==='BUTTON'?b:null;
   const wasDisabled=button?.disabled;if(button){button.disabled=true;button.setAttribute('aria-busy','true');}
-  let el,tick,screen;if(key==='sync'){screen=syncScreen();el=screen.el;tick=setInterval(screen.update,250);screen.update()}else el=notice(label);try{await frame();const result=await fn();if(finish){const msg=finish(result);if(screen){clearInterval(tick);screen.finish(msg)}else{el.remove();el=notice(msg.text,msg.state);setTimeout(()=>el.remove(),3500)}}else el.remove();return result;}
-  catch(e){if(screen){clearInterval(tick);screen.finish({text:e.message||'Action failed. Try again.',state:'error'})}else{el.remove();el=notice(e.message||'Action failed. Try again.','error');setTimeout(()=>el.remove(),5000);}console.error(e);}
-  finally{clearInterval(tick);if(key==='sync'){cloudDeadline=0;cloudProgressCache=new WeakMap();cloudCancel=false;}active.delete(key);if(button?.isConnected){button.disabled=wasDisabled;button.removeAttribute('aria-busy');}}
+  let el,tick,screen,delay;if(key==='sync'){screen=syncScreen();el=screen.el;tick=setInterval(screen.update,250);screen.update()}else delay=setTimeout(()=>{el=notice(label)},500);try{if(screen)await frame();const result=await fn();if(finish){const msg=finish(result);if(screen){clearInterval(tick);screen.finish(msg)}else{el?.remove();el=notice(msg.text,msg.state);setTimeout(()=>el.remove(),3500)}}else el?.remove();return result;}
+  catch(e){if(screen){clearInterval(tick);screen.finish({text:e.message||'Action failed. Try again.',state:'error'})}else{el?.remove();el=notice(e.message||'Action failed. Try again.','error');setTimeout(()=>el.remove(),5000);}console.error(e);}
+  finally{clearTimeout(delay);clearInterval(tick);if(key==='sync'){cloudDeadline=0;cloudProgressCache=new WeakMap();cloudCancel=false;}active.delete(key);if(button?.isConnected){button.disabled=wasDisabled;button.removeAttribute('aria-busy');}}
  }
  const sync=syncCloud;syncCloud=function(manual=false,silent=false){if(!manual||silent)return sync(manual,silent);return run('sync','SYNCING FRANCHISES…',()=>sync(manual,silent),ok=>({text:ok?'SYNC COMPLETE':pendingCloud?'SYNC NEEDS REVIEW':cloudOutcome||'SYNC NOT CONFIRMED — RETRY',state:ok?'success':'error'}));};
  const load=loadSlot;loadSlot=function(...a){return run('load','LOADING FRANCHISE…',()=>load(...a));};
@@ -30,5 +30,5 @@
  const fa=submitFA306;submitFA306=function(...a){return run('offer','SUBMITTING OFFER…',()=>fa(...a));};
  const resign=submit303;submit303=function(...a){return run('offer','NEGOTIATING CONTRACT…',()=>resign(...a));};
  const ex=runEx;runEx=function(...a){return run('match','PREPARING MATCHUP…',()=>ex(...a));};
- const write=writeSlots;writeSlots=function(...a){const p=write(...a);let el=notice('SAVING PROGRESS…');p.then(()=>{el.remove();let n=notice('PROGRESS SAVED','success');setTimeout(()=>n.remove(),1500)},()=>el.remove());return p;};
+ // Routine autosaves do not generate notifications; callers retain original error handling.
 })();
