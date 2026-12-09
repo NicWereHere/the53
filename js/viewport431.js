@@ -1,0 +1,5 @@
+/* Prevent page-level touch scrolling while preserving nested scroll regions. */
+(()=>{let x=0,y=0;const app=document.getElementById('app');
+ document.addEventListener('touchstart',e=>{if(e.touches.length===1){x=e.touches[0].clientX;y=e.touches[0].clientY}},{passive:true});
+ document.addEventListener('touchmove',e=>{if(!e.cancelable||e.touches.length!==1||!app.querySelector('.ix-arena'))return;const t=e.touches[0],dx=t.clientX-x,dy=t.clientY-y;x=t.clientX;y=t.clientY;let el=e.target instanceof Element?e.target:null;if(el?.closest('input,select,textarea'))return;for(;el&&el!==document.body;el=el.parentElement){const s=getComputedStyle(el);if(Math.abs(dy)>=Math.abs(dx)&&/auto|scroll/.test(s.overflowY)&&el.scrollHeight>el.clientHeight+1&&((dy<0&&el.scrollTop+el.clientHeight<el.scrollHeight-1)||(dy>0&&el.scrollTop>0)))return;if(Math.abs(dx)>Math.abs(dy)&&/auto|scroll/.test(s.overflowX)&&el.scrollWidth>el.clientWidth+1&&((dx<0&&el.scrollLeft+el.clientWidth<el.scrollWidth-1)||(dx>0&&el.scrollLeft>0)))return;}e.preventDefault();},{passive:false});
+})();

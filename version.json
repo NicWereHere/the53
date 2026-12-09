@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc9-preview1",
-  "build": 430,
-  "file": 231,
-  "name": "The Polish Update",
-  "description": "Presentation polish preview: interactions, transitions, loading feedback and notification history."
+  "version": "3.5.0-rc9-preview2",
+  "build": 431,
+  "file": 232,
+  "name": "Single-Screen Update",
+  "description": "Fixed viewport shell, internal scrolling and gameplay gesture containment."
 }
