@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview3", "build": 435, "file": 236, "name": "Performance & Controller Feedback", "description": "Controller lifecycle notifications, softer cursor, deferred tabs, performance presets and portrait loading."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview3.1", "build": 436, "file": 237, "name": "Controller Polish", "description": "Controller-only automatic selection, Settings cursor and activation, connection indicator and shorter deferred tab delay."});

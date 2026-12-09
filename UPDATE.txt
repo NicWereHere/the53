@@ -1,2 +1,2 @@
-RC9 Preview 3 | Build 435 | File 236
-Controller lifecycle notifications, softer cursor, deferred tabs, performance presets and portrait loading.
+RC9 Preview 3.1 | Build 436 | File 237
+Controller-only automatic selection, Settings cursor and activation, connection indicator and shorter deferred tab delay.
