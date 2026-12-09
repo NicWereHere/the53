@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc9-preview3.3",
-  "build": 438,
-  "file": 239,
-  "name": "Intelligent Menu Loading",
-  "description": "Bounded artwork cache, idle team artwork preloading, first/repeat tab timings, paint-first cancellable controller navigation."
+  "version": "3.5.0-rc9-preview4",
+  "build": 439,
+  "file": 240,
+  "name": "Audio & Atmosphere",
+  "description": "Compressed soundtrack, optional track downloads, audio controls, expanded tips and deferred coach scheme scoring."
 }
