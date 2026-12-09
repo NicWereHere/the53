@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview4", "build": 439, "file": 240, "name": "Audio & Atmosphere", "description": "Compressed soundtrack, optional track downloads, audio controls, expanded tips and deferred coach scheme scoring."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview4.1", "build": 440, "file": 241, "name": "Soundtrack Hotfix", "description": "Audio playback recovery, diagnostics, and offline soundtrack cache migration."});
