@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview3.3", "build": 438, "file": 239, "name": "Intelligent Menu Loading", "description": "Bounded artwork cache, idle team artwork preloading, first/repeat tab timings, paint-first cancellable controller navigation."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview4-revised", "build": 442, "file": 243, "name": "Presentation Polish", "description": "Persistent notification history, event styling and 100 loading tips; stable audio preserved."});
