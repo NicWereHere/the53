@@ -1,2 +1,2 @@
-RC9 Preview 4.2 | Build 441 | File 242
-Restore original MP3 soundtrack; retain offline manager and audio diagnostics. Redownload offline music.
+RC9 Preview 3.3 | Build 438 | File 239
+Bounded artwork cache, idle team artwork preloading, first/repeat tab timings, paint-first cancellable controller navigation.

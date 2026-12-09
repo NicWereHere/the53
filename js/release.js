@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview4.2", "build": 441, "file": 242, "name": "Soundtrack Restoration", "description": "Restore original MP3 soundtrack; retain offline manager and audio diagnostics. Redownload offline music."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview3.3", "build": 438, "file": 239, "name": "Intelligent Menu Loading", "description": "Bounded artwork cache, idle team artwork preloading, first/repeat tab timings, paint-first cancellable controller navigation."});
