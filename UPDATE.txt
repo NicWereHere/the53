@@ -1,2 +1,2 @@
-RC9 Preview 4.1 | Build 440 | File 241
-Audio playback recovery, diagnostics, and offline soundtrack cache migration.
+RC9 Preview 4.2 | Build 441 | File 242
+Restore original MP3 soundtrack; retain offline manager and audio diagnostics. Redownload offline music.

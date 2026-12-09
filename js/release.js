@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview4.1", "build": 440, "file": 241, "name": "Soundtrack Hotfix", "description": "Audio playback recovery, diagnostics, and offline soundtrack cache migration."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview4.2", "build": 441, "file": 242, "name": "Soundtrack Restoration", "description": "Restore original MP3 soundtrack; retain offline manager and audio diagnostics. Redownload offline music."});
