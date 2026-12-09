@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc7-preview9",
-  "build": 428,
-  "file": 229,
-  "name": "League Management",
-  "description": "Schedule matchup layout, standings, season leaders, medical and roster improvements, and league results wire."
+  "version": "3.5.0-rc8",
+  "build": 429,
+  "file": 230,
+  "name": "Franchise Headquarters",
+  "description": "Financial HQ, coaching headquarters, season recap and landscape layout fixes."
 }

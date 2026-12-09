@@ -1,1 +1,2 @@
-Preview 9: league management presentation. Existing cloud, storage, financial and gameplay code preserved. Transaction history and expanded historical stats remain pending.
+3.5.0 RC8 | Build 429 | File 230
+Financial HQ, Coaching HQ, Season Recap and responsive landscape fixes.
