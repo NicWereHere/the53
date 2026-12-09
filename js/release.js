@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview5.5", "build": 450, "file": 251, "name": "53SN Broadcast Integration Fix", "description": "Explicit lineup navigation and halftime transition fixes."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview5.6", "build": 451, "file": 252, "name": "53SN Broadcast Visual Polish", "description": "Full-screen broadcast styling and approved network artwork."});
