@@ -1,3 +1,4 @@
-Preview 6.3 / Build 460 / File 261
-Eight isolated practice scenarios, Training Center, rookie tips and dive input fix.
-Academy uses guided scenarios, not the live franchise engine.
+Build 461 / Preview 6.4 — Landscape First foundation
+Based on tested build 458; training additions excluded.
+Compact landscape navigation, safe areas, visible viewport sizing, internal content scrolling and dialog bounds.
+Screen-specific redesigns and dive fix remain pending.

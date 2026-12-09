@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc9-preview6.3",
-  "build": 460,
-  "file": 261,
-  "name": "Franchise Academy",
-  "description": "Eight isolated practice scenarios, Training Center, rookie tips and dive input fix."
+  "version": "3.5.0-rc9-preview6.4",
+  "build": 461,
+  "file": 262,
+  "name": "Landscape First: Viewport Foundation",
+  "description": "Landscape mobile viewport, fixed navigation and safe-area layout foundation; based on build 458."
 }
