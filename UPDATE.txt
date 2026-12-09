@@ -1,2 +1,2 @@
-Preview 6.1.1 / Build 456 / File 257
-Distinct timing zones and manual kickoff types. Existing punt mechanics retained.
+Preview 6.1.3 / Build 458 / File 259
+Animated kick flight replays and return control improvements.
