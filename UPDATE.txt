@@ -1,2 +1,2 @@
-RC9 Preview 4 Revised | Build 442 | File 243
-Persistent notification history, event styling and 100 loading tips; stable audio preserved.
+RC9 Preview 4.1 Revised | Build 443 | File 244
+Avoid redundant coach rendering and unchanged franchise saves.

@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview4-revised", "build": 442, "file": 243, "name": "Presentation Polish", "description": "Persistent notification history, event styling and 100 loading tips; stable audio preserved."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview4.1-revised", "build": 443, "file": 244, "name": "Coaching Performance", "description": "Avoid redundant coach rendering and unchanged franchise saves."});
