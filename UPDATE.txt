@@ -1,1 +1,1 @@
-3.5.0-rc7-preview5 — Live sync stages and cancellation, revision-only checks, cached comparisons and bounded cloud requests. Failed syncs require manual retry.
+Worker-based canonical comparisons, per-franchise progress and manual-only save transfers.

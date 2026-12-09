@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc7-preview5", "build": 424, "file": 225, "name": "Cloud Sync Repair", "description": "Live sync stages and cancellation, revision-only checks, cached comparisons and bounded cloud requests. Failed syncs require manual retry."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc7-preview6", "build": 425, "file": 226, "name": "Cloud Comparison Optimization", "description": "Worker-based canonical comparisons, per-franchise progress and manual-only save transfers."});
