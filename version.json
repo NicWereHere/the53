@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc7-preview6",
-  "build": 425,
-  "file": 226,
-  "name": "Cloud Comparison Optimization",
-  "description": "Worker-based canonical comparisons, per-franchise progress and manual-only save transfers."
+  "version": "3.5.0-rc7-preview7",
+  "build": 426,
+  "file": 227,
+  "name": "Cloud Sync Experience",
+  "description": "Full-screen sync feedback, live stages, elapsed time and 25 shuffled franchise tips."
 }

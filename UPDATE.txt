@@ -1,1 +1,1 @@
-Worker-based canonical comparisons, per-franchise progress and manual-only save transfers.
+Full-screen sync feedback, live stages, elapsed time and 25 shuffled franchise tips.
