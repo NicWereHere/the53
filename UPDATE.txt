@@ -1,2 +1,1 @@
-RC9 Preview 4.1 Revised | Build 443 | File 244
-Avoid redundant coach rendering and unchanged franchise saves.
+Build 445 / File 246 — 53SN pregame presentation. Existing Display broadcast settings control Full, Minimal and Off.

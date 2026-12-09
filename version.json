@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc9-preview4.1-revised",
-  "build": 443,
-  "file": 244,
-  "name": "Coaching Performance",
-  "description": "Avoid redundant coach rendering and unchanged franchise saves."
+  "version": "3.5.0-rc9-preview5.0",
+  "build": 445,
+  "file": 246,
+  "name": "53SN Pregame Presentation",
+  "description": "Dynamic pregame matchup with existing team and player artwork."
 }
