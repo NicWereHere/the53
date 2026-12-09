@@ -1,2 +1,2 @@
-Preview 6.1 / Build 455 / File 256
-Field goals and extra points: aim, crosswind, power and accuracy. Existing punt and kickoff mechanics retained.
+Preview 6.1.1 / Build 456 / File 257
+Distinct timing zones and manual kickoff types. Existing punt mechanics retained.

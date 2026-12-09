@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.1", "build": 455, "file": 256, "name": "Special Teams: Placekicking", "description": "Skill-based field goals and extra points with aim, crosswind and timing."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.1.1", "build": 456, "file": 257, "name": "Special Teams: Timing and Kickoffs", "description": "Distinct power and accuracy zones, timing feedback and four kickoff types."});
