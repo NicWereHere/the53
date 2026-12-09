@@ -1,2 +1,2 @@
-3.5.0 RC9 Preview 2.2 | Build 433 | File 234
-Desktop start screen, touch HUD, compact legacy and delayed loading feedback.
+RC9 Preview 2.3 | Build 434 | File 235
+Exhibition fallback scrolling, compact legacy and soft cursor.

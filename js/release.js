@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview2.2", "build": 433, "file": 234, "name": "Mobile & Desktop Experience", "description": "Desktop launch gate, compact legacy, touch HUD and quiet routine navigation."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview2.3", "build": 434, "file": 235, "name": "Emergency Layout Fix", "description": "Accessible exhibition and legacy layouts, fallback scrolling and soft controller cursor."});
