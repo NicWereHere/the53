@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.4.4", "build": 465, "file": 266, "name": "Gameplay & Audio", "description": "Dive movement and scoring corrections, franchise event cues and menu mute."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.4.4.1", "build": 466, "file": 267, "name": "Stadium Audio & Match Stability", "description": "Independent stadium audio, initial field rendering and match error diagnostics."});

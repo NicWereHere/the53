@@ -1,3 +1,6 @@
+3.5.0-rc9-preview6.4.4.1 | Build 466 | File 267
+Stadium audio independent of background music compatibility; initial draw before pregame; match startup and frame diagnostics. Live verification pending.
+
 Preview 6.4.4 | Build 465 | File 266
 Dive movement and scoring corrections, franchise event cues and menu mute.
 Device testing pending.
