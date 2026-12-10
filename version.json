@@ -1,7 +1,7 @@
 {
-  "version": "3.5.0-rc9-preview6.4.4.1",
-  "build": 466,
-  "file": 267,
-  "name": "Stadium Audio & Match Stability",
-  "description": "Independent stadium audio, initial field rendering and match error diagnostics."
+  "version": "3.5.0-rc9-preview6.4.4.2",
+  "build": 467,
+  "file": 268,
+  "name": "Match Branding Stability",
+  "description": "Resolve match branding by team identity and correct league logo URL."
 }
