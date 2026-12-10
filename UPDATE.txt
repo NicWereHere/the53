@@ -1,2 +1,3 @@
-Preview 6.4.2 | Build 463 | File 264
-Shared compact landscape franchise shell, headers, grids, tables, settings and dialogs. News toggle. Existing gameplay and save logic unchanged. Device testing pending.
+Preview 6.4.3 | Build 464 | File 265
+Interface & Immersion
+Compact depth chart, crimson Exit Game, Focus mode, quick actions and reduced-motion-aware transitions.

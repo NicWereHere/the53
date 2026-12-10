@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.4.2", "build": 463, "file": 264, "name": "Franchise Interface Overhaul", "description": "Shared compact landscape franchise layout, submenus, dialogs and collapsible news ticker."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.4.3", "build": 464, "file": 265, "name": "Interface & Immersion", "description": "Compact depth chart, crimson Exit Game, focus mode, quick actions and menu transitions."});

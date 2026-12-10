@@ -878,3 +878,43 @@ body.main-menu.quality-low .game-menu,body.main-menu.perf435-performance .game-m
  body:has(#app>.team-heading) dialog[open] .premium-tabs{margin-bottom:5px!important;gap:4px!important}
  body:has(#app>.team-heading) dialog[open] .premium-tabs button{min-height:36px!important}
 }
+
+/* 464: dedicated depth chart dimensions and interface controls. */
+#app .game-menu .exit453, body.main-menu .game-choice.exit453{background:linear-gradient(155deg,#a72b48,#69152c)!important;border-color:#f15b78!important;color:#fff!important;box-shadow:0 0 12px #a72b4840!important}
+body.main-menu .game-choice.exit453:is(:hover,:focus-visible){background:linear-gradient(155deg,#c83858,#821b36)!important;box-shadow:0 0 18px #ef476d90!important}
+#app #content .rc4 .rc4-starter{display:block!important;position:relative!important;min-width:0!important;max-width:100%!important;overflow:hidden!important}
+#app #content .rc4 .rc4-starter>svg.player-character{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;min-height:0!important;overflow:hidden!important;margin:auto!important}
+#app #content .rc4 .depth-row325 .depth-mini3313{display:inline-block!important;flex:0 0 36px!important;width:36px!important;height:44px!important;overflow:hidden!important}
+#app #content .rc4 .depth-row325 .depth-mini3313>svg{width:36px!important;height:44px!important;max-width:36px!important;max-height:44px!important}
+#app #content .rc4 .depth-row325>button:first-child{display:flex!important;align-items:center;gap:6px;min-width:0;overflow:hidden}
+#immersive464,#quick464{display:none}
+body:has(#app>.team-heading):not(.playing433) :is(#immersive464,#quick464){display:inline-flex;align-items:center;justify-content:center;min-height:30px;padding:3px 7px;font-size:11px;white-space:nowrap}
+body.immersive464:not(.playing433) #app:has(>.team-heading)>:is(.team-heading,.central-nav322,#news91){display:none!important}
+body.immersive464:not(.playing433) #app:has(>.team-heading)>#content{flex:1 1 0!important;min-height:0!important;overflow:auto!important}
+#quick-dialog464{width:min(420px,90vw);max-height:85dvh;overflow:auto;padding:12px}
+#quick-dialog464 .quick-grid464{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+#quick-dialog464 button{min-height:40px;white-space:normal}
+@media (orientation:landscape) and (max-height:600px) and (pointer:coarse){
+ #app #content .rc4 .rc4-depth-board{grid-template-columns:minmax(0,1fr) 66px!important;gap:4px!important;align-items:start}
+ #app #content .rc4 .rc4-depth-board>div{min-width:0;overflow-x:auto}
+ #app #content .rc4 .rc4-depth-line{min-width:0!important;justify-content:center!important;gap:3px!important;margin:3px 0!important}
+ #app #content .rc4 .rc4-position{flex:0 1 94px!important;min-width:0!important;max-width:94px!important}
+ #app #content .rc4 .rc4-starter{height:64px!important;min-height:64px!important;padding:0!important}
+ #app #content .rc4 .rc4-starter>svg.player-character{width:100%!important;height:48px!important;max-height:48px!important}
+ #app #content .rc4 .rc4-starter b{font-size:9px!important;padding:2px!important;box-sizing:border-box}
+ #app #content .rc4 :is(.rc4-rating,.rc4-dev){font-size:9px!important;padding:1px!important;top:2px!important}
+ #app #content .rc4 .rc4-backup{padding:1px 2px!important;font-size:9px!important;gap:2px}
+ #app #content .rc4 .rc4-position footer{padding:1px!important;font-size:10px!important;min-height:0!important}
+ #app #content .rc4 .rc4-tools{gap:4px!important;margin:3px 0!important}
+ #app #content .rc4 .rc4-tools button{min-height:36px!important;padding:3px 7px!important}
+ #app #content .rc4 .rc4-depth-board aside{padding:2px!important;gap:4px!important;min-width:0}
+ #app #content .rc4 .rc4-depth-board aside button{white-space:normal!important;min-height:36px}
+ body:has(#app>.team-heading):not(.playing433) #franchise-news463{margin-left:0!important}
+ body:has(#app>.team-heading):not(.playing433) #immersive464{margin-left:auto}
+}
+@media (prefers-reduced-motion:no-preference){
+ #app>.central-nav322 button,.game-menu .game-choice,#quick-dialog464 button{transition:filter 120ms,box-shadow 120ms,opacity 120ms}
+ #app>.central-nav322 button:active,.game-menu .game-choice:active,#quick-dialog464 button:active{filter:brightness(1.25);opacity:.86}
+ #app #content.franchise-transition464{animation:franchise-enter464 150ms ease-out}
+ @keyframes franchise-enter464{from{opacity:.72;translate:0 3px}to{opacity:1;translate:0 0}}
+}
