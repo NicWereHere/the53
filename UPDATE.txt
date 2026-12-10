@@ -1,4 +1,2 @@
-Build 461 / Preview 6.4 — Landscape First foundation
-Based on tested build 458; training additions excluded.
-Compact landscape navigation, safe areas, visible viewport sizing, internal content scrolling and dialog bounds.
-Screen-specific redesigns and dive fix remain pending.
+Preview 6.4.2 | Build 463 | File 264
+Shared compact landscape franchise shell, headers, grids, tables, settings and dialogs. News toggle. Existing gameplay and save logic unchanged. Device testing pending.

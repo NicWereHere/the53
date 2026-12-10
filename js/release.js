@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.4", "build": 461, "file": 262, "name": "Landscape First: Viewport Foundation", "description": "Landscape mobile viewport, fixed navigation and safe-area layout foundation; based on build 458."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.4.2", "build": 463, "file": 264, "name": "Franchise Interface Overhaul", "description": "Shared compact landscape franchise layout, submenus, dialogs and collapsible news ticker."});
