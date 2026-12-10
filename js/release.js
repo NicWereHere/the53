@@ -1,1 +1,1 @@
-const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.4.3", "build": 464, "file": 265, "name": "Interface & Immersion", "description": "Compact depth chart, crimson Exit Game, focus mode, quick actions and menu transitions."});
+const RELEASE = Object.freeze({"version": "3.5.0-rc9-preview6.4.4", "build": 465, "file": 266, "name": "Gameplay & Audio", "description": "Dive movement and scoring corrections, franchise event cues and menu mute."});
